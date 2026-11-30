@@ -64,7 +64,7 @@ const copy = {
     appCutGuides: "AppCut Guides",
     feedback: "Share feedback", vote: "Vote on features", language: "Language",
     instagram: "Bricks on Instagram", linkedin: "Bricks on LinkedIn",
-    tagline: "Productivity apps for Apple platforms.", copyright: "© 2026 Bricks Apps. Made with care.",
+    tagline: "Productivity apps for Apple platforms.", copyright: "© 2026 Bricks Apps",
     appearance: "Appearance", auto: "System", light: "Light", dark: "Dark",
   },
   es: {
@@ -75,7 +75,7 @@ const copy = {
     appCutGuides: "Guías de AppCut",
     feedback: "Comparte tus comentarios", vote: "Vota por nuevas funciones", language: "Idioma",
     instagram: "Bricks en Instagram", linkedin: "Bricks en LinkedIn",
-    tagline: "Apps de productividad para plataformas Apple.", copyright: "© 2026 Bricks Apps. Hecho con cuidado.",
+    tagline: "Apps de productividad para plataformas Apple.", copyright: "© 2026 Bricks Apps",
     appearance: "Apariencia", auto: "Sistema", light: "Claro", dark: "Oscuro",
   },
 };

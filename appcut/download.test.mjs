@@ -20,21 +20,8 @@ assert.match(html, /class="bricks-brand" aria-label="AppCut home"/);
 assert.doesNotMatch(html, /<form|list-manage|hero-email|drops in extra clips to cover more features/i);
 assert.doesNotMatch(script, /signup|mailchimp|FormData|beta-cta/i);
 const schema = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
-const application = schema["@graph"].find((item) => item["@type"] === "SoftwareApplication");
-const description = html.match(/<meta name="description" content="([^"]+)"/)[1];
-assert.equal(html.match(/<meta property="og:description" content="([^"]+)"/)[1], description);
-assert.equal(html.match(/<meta name="twitter:description" content="([^"]+)"/)[1], description);
-assert.equal(application.description, description);
 assert.match(html, /<title>AppCut — App Store Videos for Indie Developers<\/title>/);
 assert.equal(html.match(/<meta property="og:title" content="([^"]+)"/)[1], html.match(/<meta name="twitter:title" content="([^"]+)"/)[1]);
-const faq = schema["@graph"].find((item) => item["@type"] === "FAQPage");
-const answers = [...html.matchAll(/<details name="faq"><summary>(.*?)<\/summary>[\s\S]*?<p>(.*?)<\/p>[\s\S]*?<\/details>/g)];
-assert.equal(answers.length, faq.mainEntity.length);
-for (const question of faq.mainEntity) {
-  assert.ok(html.includes(`<summary>${question.name}</summary>`));
-  const answer = answers.find((match) => match[1] === question.name)?.[2].replace(/<[^>]*>/g, "").replace(/&amp;/g, "&");
-  assert.equal(answer, question.acceptedAnswer.text);
-}
 
 assert.deepEqual(schema["@graph"].find((item) => item["@type"] === "SoftwareApplication").offers.map(({name, price, priceCurrency}) => [name, price, priceCurrency]), [["Pro monthly", "4.99", "USD"], ["Pro yearly", "39.99", "USD"], ["Pro lifetime", "149.99", "USD"]]);
 for (const price of ["$4.99", "$39.99", "$149.99"]) assert.ok(html.includes(price));
@@ -50,7 +37,7 @@ assert.equal((html.match(/aria-label="Download for Mac"/g) ?? []).length, 3);
 
 const pricing = html.match(/<section\b[^>]*\bid="download"[^>]*>[\s\S]*?<\/section>/)?.[0];
 assert.ok(pricing, "The pricing section must be present");
-assert.match(hero, /<p class="download-caption"[^>]*>No accounts · Works offline · macOS Tahoe 15\.0\+<\/p>/);
+assert.match(hero, /<p class="download-caption"[^>]*>No accounts · Works offline · macOS 15\.0\+<\/p>/);
 assert.match(html, /Pro adds ProRes 422 HQ \(MOV\) and watermark-free export\./);
 assert.match(pricing, /Cancel anytime\. All prices are in USD\./);
 
@@ -100,6 +87,25 @@ for (const [page, destination] of [
   const deliveryStep = page === html ? "03 · Export" : "03 · Deliver";
   const steps = ["01 · Replace", "02 · Adapt", deliveryStep].map(marker => page.indexOf(marker));
   assert.ok(steps[0] >= 0 && steps[0] < steps[1] && steps[1] < steps[2]);
+
+  const graph = JSON.parse(page.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1])["@graph"];
+  const application = graph.find(item => item["@type"] === "SoftwareApplication");
+  const description = page.match(/<meta name="description" content="([^"]+)"/)[1];
+  assert.equal(page.match(/<meta property="og:description" content="([^"]+)"/)[1], description);
+  assert.equal(page.match(/<meta name="twitter:description" content="([^"]+)"/)[1], description);
+  assert.equal(application.description, description);
+
+  const faq = graph.find(item => item["@type"] === "FAQPage");
+  const answers = [...page.matchAll(/<details name="faq"><summary>(.*?)<\/summary>[\s\S]*?<p>(.*?)<\/p>[\s\S]*?<\/details>/g)];
+  assert.equal(answers.length, faq.mainEntity.length);
+  for (const question of faq.mainEntity) {
+    assert.ok(page.includes(`<summary>${question.name}</summary>`));
+    const answer = answers.find(match => match[1] === question.name)?.[2].replace(/<[^>]*>/g, "").replace(/&amp;/g, "&");
+    assert.equal(answer, question.acceptedAnswer.text);
+  }
+  const directUpload = faq.mainEntity.find(question => question.name === "What do I need to upload directly?");
+  assert.match(directUpload?.acceptedAnswer.text ?? "", /\bPro and App Store Connect API credentials\b/);
+
   if (page === storefront) {
     assert.match(page, /href="#update-preview"[^>]*>See the update workflow/);
     assert.match(page, /href="#download">Compare Free and Pro<\/a>/);

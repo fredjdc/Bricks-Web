@@ -2,7 +2,9 @@ import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import test from "node:test";
+import { fileURLToPath } from "node:url";
 
+import { renderContent } from "../scripts/content.mjs";
 import { renderPage, sitePages } from "../scripts/layout.mjs";
 
 const root = new URL("./", import.meta.url);
@@ -39,6 +41,24 @@ test("Calc overview routes share an English body and keep their Spanish update l
   const overviewSpanish = readFileSync(new URL("index.es.html", root), "utf8");
   assert.match(legacySpanish, /<a href="\.\.\/index\.html#whats-new"[^>]*>Descubre las novedades/);
   assert.match(overviewSpanish, /<a href="https:\/\/bricksapps\.userjot\.com\/updates"[^>]*>Descubre las novedades/);
+});
+
+test("Spanish refinance renders its own comparison content and download action", async () => {
+  const route = "refinanciamiento.html";
+  const { entry } = sitePages.get(route);
+  const source = readFileSync(new URL(route, shells), "utf8");
+  const content = await renderContent(source, {
+    rootDirectory: fileURLToPath(new URL("../", root)),
+    route,
+    entry,
+  });
+  const html = renderPage(route, content);
+
+  assert.match(html, /<html lang="es-PE">/);
+  assert.match(html, /<link rel="canonical" href="https:\/\/bricks\.pe\/refinanciamiento\.html"/);
+  assert.match(html, /<h1\b[^>]*>¿Quieres refinanciar\?/);
+  assert.match(html, /<summary\b[^>]*>¿Cómo evalúo los gastos de refinanciamiento\?<\/summary>/);
+  assert.match(html, /href="https:\/\/apps\.apple\.com\/us\/app\/[^"]+\?ct=bricks_web_calc_hero&amp;mt=8"[^>]*>[^\n]*Descargar Bricks Calc<\/a>/);
 });
 
 test("hosted and direct-open Calc link to the standalone Mortgage Guides page from the footer", {

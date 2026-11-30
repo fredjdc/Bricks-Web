@@ -31,7 +31,7 @@ export function createContentLayouts({ bricks, calc }) {
     "calc.html": { ...calcPage("calc-index", { bilingual: true }), spanishEntry: "calc" },
     "homebuyers.html": calcPage("homebuyers"),
     "refinance.html": calcPage("refinance"),
-    "refinanciamiento.html": calcPage("calculadora-hipotecaria", { language: "es" }),
+    "refinanciamiento.html": calcPage("refinanciamiento", { language: "es" }),
     "calculadora-hipotecaria.html": calcPage("calculadora-hipotecaria", { language: "es" }),
     "about.html": infoPage("about", "Sobre Bricks Apps"),
     "help.html": infoPage("help", "Centro de ayuda | Bricks Apps"),
@@ -58,7 +58,7 @@ export function createContentLayouts({ bricks, calc }) {
         ["Bricks Scan", scanStore + "?ct=bricks_web_leads_header_menu_scan&mt=8"],
         ["Bricks Leads", "/leads.html"],
       ],
-      action: [localized("Join the beta", "Únete al beta"), leadsSignup],
+      action: [localized("Request beta access", "Solicitar acceso a la beta"), leadsSignup],
       },
     "living.html": {
       entry: "living", language: "es", styles: ["features"],

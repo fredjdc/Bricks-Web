@@ -66,7 +66,7 @@ function renderStructuredData() {
         "@id": `${HUB_URL}#collection`,
         url: HUB_URL,
         name: "AppCut Guides",
-        description: "Practical guidance for planning, capturing, editing, and delivering App Preview videos.",
+        description: "Plan, record, edit, and deliver App Preview videos.",
         isPartOf: {
           "@type": "WebSite",
           name: "Bricks Apps",
