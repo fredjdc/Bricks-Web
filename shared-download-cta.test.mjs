@@ -25,8 +25,9 @@ test("the homepage and AppCut use the shared download call to action styles", ()
   assert.match(css, /\.bricks-download-cta \.bricks-cta-button \{\s*display: inline-flex/);
 });
 
-test("AppCut closing CTA has a heading, one description, and an accessible download link", async () => {
-  const closing = renderPage("appcut/index.html", appCut).match(/<section class="bricks-cta-section"[^>]*>[\s\S]*?<\/section>/)?.[0];
+test("AppCut closing CTA has a heading, one description, and a launch signup link", async () => {
+  const landing = renderPage("appcut/index.html", appCut);
+  const closing = landing.match(/<section class="bricks-cta-section"[^>]*>[\s\S]*?<\/section>/)?.[0];
   assert.ok(closing);
   assert.match(closing, /class="bricks-download-cta reveal"/);
   assert.match(closing, /aria-labelledby="final-title"/);
@@ -35,8 +36,7 @@ test("AppCut closing CTA has a heading, one description, and an accessible downl
   assert.equal((closing.match(/<p\b/g) ?? []).length, 1);
   assert.match(closing, /<img class="bricks-cta-icon" src="\/appcut\/AppIcon\.png" width="144" height="144" alt="">\s*<h2/);
   assert.doesNotMatch(closing, /trial|availability|bricks-cta-note/i);
-  assert.match(closing, /href="https:\/\/testflight\.apple\.com\/join\/UgyQd6ES" aria-label="Download for Mac"/);
-  assert.match(closing, /src="\.\.\/images\/apple-icon-black\.svg" width="18" height="18" alt=""/);
+  assert.match(closing, /href="#appcut-launch-signup">Get notified<\/a>/);
   assert.match(css, /:focus-visible \{ outline: 3px solid var\(--cta-text\)/);
   assert.match(css, /@media \(prefers-reduced-motion: reduce\)/);
   for (const asset of ["images/apple-icon-white.svg", "images/apple-icon-black.svg"]) assert.ok((await read(asset)).includes("<svg"));

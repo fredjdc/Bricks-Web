@@ -45,9 +45,22 @@ export const publishedProductFiles = new Map([
   ]),
 ]);
 
+// Keep published media URLs working after the move to /appcut/.
+export const publishedMediaAliases = [
+  ["app-preview-editor/assets", "appcut/assets"],
+  ["app-preview-editor/AppIcon.png", "appcut/AppIcon.png"],
+  ["app-preview-editor/assets/app-preview-editor-app.png", "appcut/assets/appcut-editor.png"],
+  ["app-preview-editor/assets/app-preview-scene-app.png", "appcut/assets/appcut-template.png"],
+];
+
 export function assetSourcePath(published) {
   const exact = publishedProductFiles.get(published);
   if (exact) return exact;
+  const mediaAlias = publishedMediaAliases.findLast(([path]) => published === path || published.startsWith(path + "/"));
+  if (mediaAlias) {
+    const [path, source] = mediaAlias;
+    return source + published.slice(path.length);
+  }
   for (const [prefix, source] of publishedAssetDirectories) {
     if (!published.startsWith(prefix + "/")) continue;
     const file = published.slice(prefix.length + 1);

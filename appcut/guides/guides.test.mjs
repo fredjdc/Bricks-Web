@@ -215,15 +215,13 @@ test("the enhanced catalog restores, filters, resets, and responds to history st
   delete globalThis.window;
 });
 
-test("guide beta actions reach the current beta landing and Quick Start has a poster", () => {
-  const landing = readFileSync(new URL("index.html", shells), "utf8");
-  assert.match(landing, /id="top"/);
-  assert.match(landing, /https:\/\/testflight\.apple\.com\/join\/UgyQd6ES/);
+test("guide beta actions open TestFlight and Quick Start has a poster", () => {
   for (const path of ["index.html", ...guideRegistry.filter(guide => guide.status === "published").map(guide => `${guide.slug}/index.html`)]) {
     const source = readGuide(path);
     const page = renderPage(`appcut/guides/${path}`, source);
     assert.doesNotMatch(page, /#hero-email/);
-    assert.match(page, /href="\/appcut\/#top" class="bricks-nav-action">Get Beta Access/);
+    assert.match(page, /href="https:\/\/testflight\.apple\.com\/join\/UgyQd6ES" class="bricks-nav-action">Get Beta Access/);
+    assert.doesNotMatch(source, /#top">Get Beta Access/);
   }
   const path = "getting-started/index.html";
   const quickStart = new URL(path, import.meta.url);

@@ -6,7 +6,7 @@ import { copyFile, cp, lstat, mkdir, mkdtemp, readFile, readdir, rename, rm, wri
 import { renderAnalytics } from "./analytics.mjs";
 import { localePath, renderContent } from "./content.mjs";
 import { renderLocalPage } from "./local-pages.mjs";
-import { localPagePath, pageSourcePath, publishedAssetDirectories, publishedProductFiles } from "./product-paths.mjs";
+import { localPagePath, pageSourcePath, publishedAssetDirectories, publishedMediaAliases, publishedProductFiles } from "./product-paths.mjs";
 import { renderPage, sitePages, siteRedirects } from "./layout.mjs";
 import { siteOrigin, validateSite } from "./validate-site.mjs";
 
@@ -110,6 +110,10 @@ try {
     } else {
       await copyFile(source, destination);
     }
+  }
+
+  for (const [alias, source] of publishedMediaAliases) {
+    await cp(join(stage, source), join(stage, alias), { recursive: true, force: false, errorOnExist: true });
   }
 
   const sharedAssets = (await readdir(join(stage, "assets/site"))).filter(name => /\.(?:css|js)$/.test(name));

@@ -82,8 +82,9 @@ test("AppCut and Scan render native comparison tables with one shared stylesheet
     const [, headingId, table] = tables[0];
     assert.ok(html.includes(`id="${headingId}"`), path);
     assert.equal([...table.matchAll(/<th scope="col">/g)].length, 3, path);
-    assert.equal([...table.matchAll(/<th scope="row">/g)].length, 7, path);
-    assert.equal([...table.matchAll(/<td>/g)].length, 14, path);
+    const rows = path === "appcut/index.html" ? 6 : 7;
+    assert.equal([...table.matchAll(/<th scope="row">/g)].length, rows, path);
+    assert.equal([...table.matchAll(/<td>/g)].length, 2 * rows, path);
     assert.doesNotMatch(table, /style="/, path);
   }
 });

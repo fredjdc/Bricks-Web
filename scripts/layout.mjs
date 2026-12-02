@@ -15,14 +15,14 @@ const appCutGuides = ["Guides", "/appcut/guides/"];
 const calcGuides = "/calc/guides/";
 
 const appCutLanding = {
-  brand: appCut, home: "#top", apple: true, styles: ["features", "comparison", "faq"],
-  action: ["Download", appCutBeta, "Download for Mac"],
+  brand: appCut, home: "#top", styles: ["features", "comparison", "faq"],
+  action: ["Get notified", "#appcut-launch-signup"],
 };
 const appCutGuide = {
   brand: appCut,
   links: [["How it works", "/appcut/#workflow"], ["Features", "/appcut/#features"], appCutGuides, ["FAQ", "/appcut/#faq"]],
   current: appCutGuides[1],
-  action: ["Get Beta Access", "/appcut/#top"],
+  action: ["Get Beta Access", appCutBeta],
 };
 const calcGuide = campaign => ({
   brand: calc,

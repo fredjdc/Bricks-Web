@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { access, readFile } from "node:fs/promises";
 
 import { renderPage } from "../scripts/layout.mjs";
+import { renderLocalPage } from "../scripts/local-pages.mjs";
 
 async function readLanding(path) {
   const source = await readFile(new URL(`./pages/${path}`, import.meta.url), "utf8");
@@ -13,12 +14,10 @@ const script = await readFile(new URL("script.js", import.meta.url), "utf8");
 const hero = html.match(/<div class="hero-copy">([\s\S]*?)<div class="hero-results"/)[1];
 assert.match(hero, /<h1\b[^>]*>.*<\/h1>/);
 assert.match(hero, /<p class="hero-lede\b[^"]*"[^>]*>[^<]+<\/p>/);
-assert.equal((hero.match(/class="download-caption"/g) ?? []).length, 1);
 
-assert.match(hero, /src="\.\.\/images\/apple-icon-white\.svg"/);
 assert.match(html, /class="bricks-brand" aria-label="AppCut home"/);
-assert.doesNotMatch(html, /<form|list-manage|hero-email|drops in extra clips to cover more features/i);
-assert.doesNotMatch(script, /signup|mailchimp|FormData|beta-cta/i);
+assert.doesNotMatch(html, /<form|list-manage|drops in extra clips to cover more features/i);
+assert.doesNotMatch(script, /mailchimp|FormData|beta-cta/i);
 const schema = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
 assert.match(html, /<title>AppCut — App Store Videos for Indie Developers<\/title>/);
 assert.equal(html.match(/<meta property="og:title" content="([^"]+)"/)[1], html.match(/<meta name="twitter:title" content="([^"]+)"/)[1]);
@@ -31,13 +30,25 @@ assert.doesNotMatch(html, /introductory (?:subscription )?pricing|limited time|p
 assert.doesNotMatch(html, /Early subscribers keep their lower renewal price|Planned regular price:/);
 assert.doesNotMatch(html, /<del>|50%|30.days|offer ends|resubscribe|plan.switch|first.billing.period/i);
 
-assert.equal((html.match(/aria-label="Download for Mac"/g) ?? []).length, 3);
+assert.equal((html.match(/>Get notified<\//g) ?? []).length, 2);
+assert.equal((html.match(/href="#appcut-launch-signup"/g) ?? []).length, 2);
+assert.equal((html.match(/data-tally-form=/g) ?? []).length, 1);
+assert.match(hero, /<div id="appcut-launch-signup" class="hero-signup tally-embed" tabindex="-1" data-tally-form="VpJg2g"/);
+assert.doesNotMatch(hero, /<details\b|>Get notified</);
+assert.doesNotMatch(html, /testflight\.apple\.com|aria-label="Download for Mac"/);
 
+const localPage = renderLocalPage(html, "appcut/index.html", new Set(["appcut/index.html"]));
+for (const page of [html, localPage]) {
+  assert.match(page, /<iframe data-embed-url="https:\/\/tally\.so\/embed\/VpJg2g\?[^"<>]+"[^>]*title="AppCut launch notification signup"/);
+  assert.match(page, /\.\.\/tally-embed\.js\?v=/);
+  assert.match(page, /class="tally-status" role="status"/);
+  assert.match(page, /class="tally-retry" type="button"/);
+  assert.doesNotMatch(page, /href="https:\/\/tally\.so\/|class="tally-fallback"/);
+}
 
 
 const pricing = html.match(/<section\b[^>]*\bid="download"[^>]*>[\s\S]*?<\/section>/)?.[0];
 assert.ok(pricing, "The pricing section must be present");
-assert.match(hero, /<p class="download-caption"[^>]*>No accounts · Works offline · macOS 15\.0\+<\/p>/);
 assert.match(html, /Pro adds ProRes 422 HQ \(MOV\) and watermark-free export\./);
 assert.match(pricing, /Cancel anytime\. All prices are in USD\./);
 
@@ -49,7 +60,6 @@ const rows = [...comparison.matchAll(/<tr><th scope="row">(.*?)<\/th><td[^>]*>(.
 assert.deepEqual(rows.map(([, feature, free, pro]) => [feature, cells(free), cells(pro)]), [
   ["H.264 video export", "Included", "Included"],
   ["Image frame export", "Included", "Included"],
-  ["Free Templates", "Included", "Included"],
   ["Pro Templates", "Not included", "Included"],
   ["ProRes video export", "Not included", "Included"],
   ["Direct App Store Connect upload", "Not included", "Included"],
@@ -75,13 +85,12 @@ const lifetime = pricing.match(/<div><dt>Lifetime<\/dt>[\s\S]*?<\/div>/)[0];
 assert.doesNotMatch(lifetime, /trial|free|\/month|\/year/i);
 
 const storefront = await readLanding("getvideoeditor.html");
-for (const [page, destination] of [
-  [html, "https://testflight.apple.com/join/UgyQd6ES"],
-  [storefront, "https://apps.apple.com/us/app/appcut-studio/id6785711605"],
-]) {
-  const links = [...page.matchAll(/<a\b[^>]*\bclass="[^"]*\bdownload-button\b[^"]*"[^>]*>/g)]
-    .map(([anchor]) => anchor.match(/\bhref="([^"]+)"/)[1]);
-  assert.deepEqual(links, Array(3).fill(destination));
+const downloadLinks = [...storefront.matchAll(/<a\b[^>]*\bclass="[^"]*\bdownload-button\b[^"]*"[^>]*>/g)]
+  .map(([anchor]) => anchor.match(/\bhref="([^"]+)"/)[1]);
+assert.deepEqual(downloadLinks, Array(3).fill("https://apps.apple.com/us/app/appcut-studio/id6785711605"));
+assert.doesNotMatch(storefront, /data-tally-form=|appcut-launch-signup/);
+
+for (const page of [html, storefront]) {
   assert.match(page, /rel="canonical" href="https:\/\/bricks\.pe\/appcut\/"/);
   assert.match(page, /id="update-preview"/);
   const deliveryStep = page === html ? "03 · Export" : "03 · Deliver";
