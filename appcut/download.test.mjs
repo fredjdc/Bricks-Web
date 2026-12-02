@@ -17,7 +17,7 @@ assert.equal((hero.match(/class="download-caption"/g) ?? []).length, 1);
 
 assert.match(hero, /src="\.\.\/images\/apple-icon-white\.svg"/);
 assert.match(html, /class="bricks-brand" aria-label="AppCut home"/);
-assert.doesNotMatch(html, /<form|list-manage|hero-email|drops in extra clips to cover more features/i);
+assert.doesNotMatch(html, /<form|list-manage|drops in extra clips to cover more features/i);
 assert.doesNotMatch(script, /signup|mailchimp|FormData|beta-cta/i);
 const schema = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
 assert.match(html, /<title>AppCut — App Store Videos for Indie Developers<\/title>/);

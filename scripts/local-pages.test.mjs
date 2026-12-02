@@ -22,8 +22,17 @@ test("file links keep the route, query, fragment, and external destinations", ()
   assert.equal(localFileHref("/calc/?source=guide#guides", article, paths), "../../../calc/index.html?source=guide#guides");
   assert.equal(localFileHref("https://www.bricks.pe/", article, paths), "../../../index.html");
   assert.equal(localFileHref("/app-preview-editor/#workflow", "index.html", paths), "appcut/index.html#workflow");
+  assert.equal(localFileHref("/app-preview-editor/?source=guide#hero-email", "index.html", paths), "appcut/index.html?source=guide#hero-email");
   assert.equal(localFileHref("#main", article, paths), "#main");
   assert.equal(localFileHref("https://testflight.apple.com/join/UgyQd6ES", article, paths), "https://testflight.apple.com/join/UgyQd6ES");
+});
+
+test("legacy AppCut signup bookmarks land at the primary action", async () => {
+  for (const path of ["appcut/index.html", "dist/appcut/index.html"]) {
+    const page = parse(await readFile(new URL(path, root), "utf8"));
+    const actions = [...elements(page)].find(node => node.attrs.some(attr => attr.name === "class" && attr.value === "hero-actions"));
+    assert.ok(actions?.attrs.some(attr => attr.name === "id" && attr.value === "hero-email"), path);
+  }
 });
 
 test("every generated page can reach its site links and local assets without HTTP", async () => {

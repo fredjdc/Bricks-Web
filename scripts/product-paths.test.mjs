@@ -41,3 +41,22 @@ test("a moved stylesheet and its image work both directly and at the original UR
   assert.match(await read("dist/" + path), /url\('\.\.\/\.\.\/images-bricks-calc\/hero\.jpg'\)/);
   await access(new URL("dist/images-bricks-calc/hero.jpg", root));
 });
+
+test("legacy AppCut media URLs serve the current assets", async () => {
+  const files = [
+    ["AppIcon.png", "AppIcon.png"],
+    ["assets/app-preview-editor-app.png", "assets/appcut-editor.png"],
+    ["assets/app-preview-scene-app.png", "assets/appcut-template.png"],
+    ["assets/product/social-preview.png", "assets/product/social-preview.png"],
+  ];
+  for (const [oldPath, currentPath] of files) {
+    const legacy = `app-preview-editor/${oldPath}`;
+    const current = `appcut/${currentPath}`;
+    assert.equal(assetSourcePath(legacy), current);
+    assert.deepEqual(
+      await readFile(new URL(`dist/${legacy}`, root)),
+      await readFile(new URL(`dist/${current}`, root)),
+      legacy,
+    );
+  }
+});
