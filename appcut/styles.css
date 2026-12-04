@@ -1,0 +1,638 @@
+:root {
+  --success: light-dark(#16803c, #5fd47d);
+  --error: light-dark(#b42318, #ff8b82);
+  --dot: light-dark(rgba(85, 98, 110, .16), rgba(174, 184, 192, .14));
+  --radius-hero: 48px;
+  --appcut-badge-bg: #facc15;
+  --appcut-badge-text: #0b0f14;
+  --appcut-badge-radius: 999px;
+}
+
+#workflow, #features, #delivery, #download { scroll-margin-top: 84px; }
+
+.hero-word { display: inline-block; }
+.hero-title-word { display: inline-block; }
+.hero-lede { max-width: 52ch; margin: 0 auto 24px; font-size: clamp(1.2rem, 2.7vw, 2rem); font-weight: 630; letter-spacing: -0.025em; line-height: 1.4; text-wrap: balance; }
+.download-button { gap: 10px; }
+.download-button picture, .download-button img { display: block; width: 20px; height: 20px; }
+.download-caption { margin: 18px auto 0; color: var(--text-secondary); font-size: 0.875rem; }
+
+.result-copy p { max-width: 52ch; color: var(--text-secondary); font-size: 1.08rem; }
+.workflow-heading { margin-inline: auto; text-align: center; }
+.workflow-heading .button { margin-top: 8px; }
+.result-section { display: grid; gap: 48px; align-items: center; }
+.result-copy h2 { margin-bottom: 16px; }
+.result-media { display: grid; place-items: center; min-width: 0; }
+
+.capabilities { background: color-mix(in srgb, var(--surface) 78%, transparent); }
+.capabilities { padding-block: 104px; }
+
+.workflow { background: color-mix(in srgb, var(--surface) 72%, transparent); }
+.workflow-media { display: none; position: relative; }
+.feature-media-image { display: block; width: 100%; height: auto; border: 1px solid var(--border); border-radius: var(--radius-large); background: var(--surface); box-shadow: var(--shadow); object-fit: contain; }
+.workflow-steps { display: grid; grid-template-columns: minmax(0, 1fr); gap: 72px; }
+.feature-title-icon { width: 32px; height: 32px; margin-bottom: 18px; opacity: 0.88; filter: var(--bricks-icon-filter, none); }
+.workflow-step > p { max-width: 52ch; color: var(--text-secondary); font-size: 1.06rem; }
+
+.mobile-workflow-media-wrap { position: relative; margin-top: 28px; }
+
+.product-tour > .section-heading { max-width: 900px; margin-bottom: 72px; }
+.product-stories { display: grid; grid-template-columns: minmax(0, 1fr); gap: 116px; }
+.story-media { position: relative; min-width: 0; }
+.story-copy h3 { margin-bottom: 16px; font-size: clamp(1.9rem, 6vw, 3rem); }
+.coming-soon-label { display: inline-block; padding: 4px 10px; border: 1px solid transparent; border-radius: var(--appcut-badge-radius); background: var(--appcut-badge-bg); color: var(--appcut-badge-text); font-size: 13px; font-weight: 650; line-height: 1.5; letter-spacing: normal; vertical-align: middle; white-space: nowrap; }
+.workflow-step ul, .capability-grid ul { display: grid; gap: 12px; margin: 24px 0 0; padding: 0; list-style: none; }
+.workflow-step li, .capability-grid li { position: relative; padding-left: 20px; color: var(--text-secondary); }
+.workflow-step li::before, .capability-grid li::before { content: ""; position: absolute; top: 0.68em; left: 0; width: 8px; height: 1px; background: currentColor; }
+
+.capability-grid { display: grid; gap: 44px; }
+.capability-grid article { padding-top: 24px; border-top: 1px solid var(--border); }
+.capability-grid h3 { margin-bottom: 20px; }
+.capability-grid article > p:not(.capability-label) { margin-bottom: 0; color: var(--text-secondary); }
+.delivery .story-copy h2 { margin-bottom: 20px; font-size: clamp(1.9rem, 6vw, 3rem); }
+.capability-grid ul { margin-top: 20px; }
+
+.pricing-options { display: grid; gap: 0; max-width: 760px; margin: 36px auto 12px; text-align: left; }
+.pricing-options > div { display: grid; grid-template-columns: auto auto; align-items: baseline; justify-content: space-between; gap: 8px 16px; padding: 16px 0; border-top: 1px solid var(--border); }
+.pricing-options dt { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; color: var(--text-secondary); font-size: 1rem; }
+.pricing-options dd { margin: 0; font-size: 1.7rem; font-weight: 680; letter-spacing: -0.025em; }
+.pricing-options dd:not(.plan-detail) > span { margin-left: 4px; color: var(--text-secondary); font-size: 0.875rem; font-weight: 400; letter-spacing: normal; }
+.pricing-options .plan-detail { grid-column: 1 / -1; margin-top: 8px; color: var(--text-secondary); font-size: 0.8rem; font-weight: 400; line-height: 1.5; letter-spacing: normal; }
+.appcut-landing .pricing-options .plan-detail > .coming-soon-label { max-width: 100%; white-space: normal; text-wrap: balance; }
+@media (min-width: 560px) {
+  .pricing-options { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(16px, 3vw, 32px); text-align: center; }
+  .pricing-options > div { display: block; }
+  .pricing-options dt { justify-content: center; margin-bottom: 8px; }
+}
+.founder-note { margin: 0 auto; padding-bottom: 48px; color: var(--text-secondary); font-size: 14px; text-align: center; }
+.founder-link { display: inline-flex; max-width: 620px; align-items: center; gap: 14px; color: inherit; text-align: left; text-decoration: none; }
+.founder-link img { width: 48px; height: 48px; flex: 0 0 auto; border: 1px solid var(--border); border-radius: 50%; object-fit: cover; }
+.founder-link strong, .founder-handle { display: block; }
+.founder-handle { margin-top: 3px; text-decoration: underline; }
+.founder-link:hover .founder-handle { color: var(--text); }
+.founder-link:focus-visible { border-radius: 8px; outline: 3px solid var(--focus); outline-offset: 5px; }
+
+.js body:not(.appcut-landing) .reveal { opacity: 0; transform: translateY(22px); transition: opacity 700ms var(--ease) var(--reveal-delay, 0ms), transform 700ms var(--ease) var(--reveal-delay, 0ms); }
+.js body:not(.appcut-landing) .reveal.is-visible { opacity: 1; transform: none; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero [data-hero-entrance] { animation: hero-intro-in 360ms var(--ease) backwards; animation-delay: var(--hero-delay, 0ms); }
+  /* Compensate for shrinkage around the side cards' existing edge origins. */
+  .hero .hero-results { --hero-media-start: 1380ms; --hero-media-stagger: 180ms; --hero-media-duration: 760ms; --hero-preview-scale: .8; --hero-preview-blur: 3px; --hero-side-distance: 100%; }
+  .hero .hero-result[data-hero-entrance] { animation-name: hero-preview-in; animation-duration: var(--hero-preview-duration, var(--hero-media-duration)); animation-timing-function: cubic-bezier(.22, 1, .36, 1); animation-delay: calc(var(--hero-media-start) + var(--hero-media-step) * var(--hero-media-stagger)); }
+  .hero .hero-result-center { --hero-media-step: 0; --hero-preview-enter-x: 0%; --hero-preview-scale: .96; --hero-preview-blur: 2px; --hero-preview-duration: 600ms; }
+  .hero .hero-result-left { --hero-media-step: 1; --hero-preview-enter-x: var(--hero-side-enter); }
+  .hero .hero-result-right { --hero-media-step: 2; --hero-preview-enter-x: calc(-1 * var(--hero-side-enter)); }
+  .hero .hero-result-left, .hero .hero-result-right { --hero-side-enter: calc(var(--hero-side-distance) - (1 - var(--hero-preview-scale)) * 50% - (1 - var(--hero-separation-progress, 0)) * var(--hero-side-rest-shift)); }
+  .hero .download-button:focus-visible, .hero .hero-results:focus-within [data-hero-entrance] { animation: none; }
+  @keyframes hero-intro-in { from { opacity: 0; filter: blur(3px); transform: translateY(8px); } to { filter: blur(0); } }
+  /* Omitting the final transform uses each card's existing responsive position. */
+  @keyframes hero-preview-in {
+    from { opacity: 0; filter: blur(var(--hero-preview-blur)); transform: translateX(var(--hero-preview-enter-x)) translateY(8px) scale(var(--hero-preview-scale)); }
+    to { opacity: 1; filter: blur(0); }
+  }
+}
+
+@media (min-width: 900px) {
+  .capabilities { padding-block: 148px; }
+  .hero-lede { width: 100%; max-width: 52ch; }
+  .workflow-layout { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(330px, 0.7fr); gap: 80px; align-items: start; }
+  .workflow-heading { max-width: 900px; margin-bottom: 96px; }
+  .product-tour > .section-heading { max-width: none; margin-bottom: 96px; }
+  .workflow-media { display: block; align-self: start; }
+  .mobile-workflow-media-wrap { display: none; }
+  .workflow-steps { gap: 0; }
+  .workflow-step { min-height: 58vh; display: flex; flex-direction: column; justify-content: center; }
+  .product-stories { gap: 144px; }
+  .capability-grid { grid-template-columns: 1.1fr 0.9fr 1.2fr; gap: 0; }
+  .capability-grid article { padding: 28px 40px 0; border-top: 1px solid var(--border); }
+  .capability-grid article + article { border-left: 1px solid var(--border); }
+}
+
+@media (min-width: 900px) and (prefers-reduced-motion: no-preference) {
+  .js .workflow-steps .workflow-step { opacity: 0.18; filter: blur(8px); transition: opacity 450ms var(--ease), filter 450ms var(--ease), transform 700ms var(--ease) var(--reveal-delay, 0ms); }
+  .js .workflow-steps .workflow-step.is-active { opacity: 1; filter: blur(0); }
+}
+
+@media (min-width: 1200px) {
+  .workflow-heading,
+  .product-tour > .section-heading { margin-bottom: 120px; }
+}
+
+@media (max-width: 560px) {
+  .button-small.download-button { gap: 6px; }
+  .button-small.download-button picture, .button-small.download-button img { width: 16px; height: 16px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1; transform: none; }
+}
+
+/* Landing only: guides retain their existing shared styles. */
+.appcut-landing {
+  --bg: var(--bricks-background);
+  --surface: var(--bricks-surface);
+  --surface-muted: var(--bricks-surface-muted);
+  --border: light-dark(rgba(11,15,20,.1), rgba(242,245,247,.12));
+  --detail: light-dark(#087ea4, #65cff3);
+  --radius-large: 32px;
+  --media-radius: var(--radius-large);
+}
+.appcut-landing .hero .download-button img { filter: var(--bricks-inverse-icon-filter, none); }
+.appcut-landing .section { padding-block: 72px; }
+.appcut-landing .hero { padding-top: 64px; gap: 56px; }
+.appcut-landing .hero-lede { max-width: 32ch; margin-bottom: var(--hero-cta-space); font-weight: 500; }
+/* Widen the measured 148.28px hero button by 50%, retaining narrow-screen fit. */
+.appcut-landing .hero .download-button { width: calc(148.28125px * 1.5); max-width: 100%; }
+.appcut-landing h2 { font-size: clamp(2.15rem,4.6vw,3.5rem); letter-spacing: -.035em; line-height: 1.08; text-wrap: balance; }
+.appcut-landing .section-heading p, .appcut-landing .result-copy p { font-size: 1.125rem; line-height: 1.65; }
+.appcut-landing .result-copy { max-width: 540px; }
+.appcut-landing .founder-note { padding-block: 24px 88px; }
+.appcut-landing .founder-panel { padding: 48px 24px; border: 1px solid var(--border); border-radius: 32px; background: var(--surface); box-shadow: var(--shadow); }
+.appcut-landing .founder-panel > img { width: 112px; height: 112px; margin: 0 auto 28px; border: 2px solid var(--border); border-radius: 50%; object-fit: cover; box-shadow: var(--shadow); }
+.appcut-landing .founder-panel h2 { color: var(--text); max-width: 680px; margin: 0 auto 24px; font-size: clamp(2rem,4.2vw,3rem); }
+.appcut-landing .founder-panel p { max-width: 720px; margin: 0 auto 24px; font-size: 1.05rem; line-height: 1.75; }
+.appcut-landing .founder-link { display: inline; font-size: .95rem; font-weight: 600; text-decoration: underline; }
+.appcut-landing .workflow, .appcut-landing .capabilities { background: transparent; }
+.appcut-landing .workflow { padding-top: 0; }
+.appcut-landing .workflow > .shell { padding: 40px 24px; border: 1px solid var(--border); border-radius: 32px; background: color-mix(in srgb,var(--surface) 92%,transparent); box-shadow: var(--shadow); }
+.appcut-landing .workflow-progress { display: flex; gap: 8px; margin: 0 0 16px; }
+.appcut-landing .workflow-progress [data-workflow-nav] { flex: 1; padding: 10px 0 0; border: 0; border-top: 2px solid var(--border); background: transparent; text-align: left; font-family: inherit; color: var(--text-secondary); font-size: .8rem; transition: border-color 350ms ease,color 350ms ease; }
+.appcut-landing .workflow-progress [aria-current] { border-color: var(--detail); color: var(--detail); font-weight: 650; }
+.appcut-landing .workflow-step h3 { font-size: clamp(1.7rem,3vw,2.25rem); }
+.appcut-landing .workflow-step > p, .appcut-landing .story-copy p { line-height: 1.65; }
+.appcut-landing .capabilities .section-heading { margin-bottom: 56px; }
+.appcut-landing .capability-grid { position: relative; gap: 32px; }
+.appcut-landing .capability-grid article { padding: 0 0 32px; border: 0; border-bottom: 1px solid var(--border); }
+.appcut-landing .capability-grid h3 { max-width: 19ch; font-size: 1.8rem; }
+.appcut-landing .capability-media { display: grid; place-items: center; aspect-ratio: 1; overflow: hidden; margin-bottom: 28px; border: 1px solid var(--border); background: var(--surface-muted); }
+.appcut-landing .capability-media img { width: 100%; height: 100%; min-height: 0; object-fit: contain; }
+.appcut-landing .capability-grid .capability-label { color: var(--detail); }
+.appcut-landing .capability-grid article > p { line-height: 1.65; }
+.appcut-landing .product-story .story-copy h3, .appcut-landing .delivery .story-copy h2 { font-size: clamp(1.9rem,3.4vw,2.75rem); }
+.appcut-landing .pricing-options { margin-top: 24px; }
+@media (min-width: 900px) {
+  .appcut-landing .section { padding-block: 104px; }
+  .appcut-landing .founder-note { padding-block: 24px 104px; }
+  .appcut-landing .founder-panel { padding: 56px; }
+  .appcut-landing .founder-panel > img { width: 144px; height: 144px; }
+  .appcut-landing .workflow { padding-top: 0; }
+  .appcut-landing .workflow > .shell { padding: 64px 48px; }
+  .appcut-landing .workflow-heading { max-width: 760px; margin-bottom: 56px; }
+  .appcut-landing .workflow-layout { grid-template-columns: minmax(0,1.25fr) minmax(280px,.8fr); gap: 48px; }
+  .appcut-landing .workflow-step { min-height: 50vh; }
+  .appcut-landing .workflow-steps .workflow-step { opacity: 1; filter: none; }
+  .appcut-landing .capability-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 48px; }
+  .appcut-landing .capability-grid article { padding-bottom: 0; border-bottom: 0; }
+  .appcut-landing .capability-grid article + article { border-left: 0; }
+  .appcut-landing .product-tour > .section-heading { max-width: 760px; margin-bottom: 72px; }
+  .appcut-landing .product-stories { gap: 112px; }
+}
+@media (max-width: 559px) {
+  .appcut-landing { --media-radius: 20px; }
+  .appcut-landing .hero { padding-top: 48px; gap: 40px; }
+  .appcut-landing .result-section { gap: 40px; }
+  .appcut-landing .workflow > .shell { padding-inline: 20px; }
+  .appcut-landing .workflow-heading { margin-bottom: 40px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .appcut-landing .workflow-media { position: static; }
+}
+
+/* Wide layout: give the three feature stories the same breathing room. */
+@media (min-width: 1200px) {
+  .appcut-landing .product-stories { row-gap: 256px; }
+  .appcut-landing .product-tour + .delivery { margin-top: 48px; }
+}
+
+/* Pricing and comparison share one surface, separate from the closing invitation. */
+.appcut-landing .pricing { padding-bottom: 32px; }
+.appcut-landing .pricing-block { max-width: none; margin-inline: auto; padding: 64px 32px; border: 1px solid var(--border); border-radius: var(--radius-large); background: var(--surface); box-shadow: var(--shadow); }
+.appcut-landing .pricing-block > .coming-soon-label { display: block; width: fit-content; margin-inline: auto; }
+.appcut-landing .pricing-block > #included-title { margin-top: 32px; padding-top: 32px; border-top: 1px solid var(--border); }
+.appcut-landing .pricing-block > h2 { max-width: 760px; margin: 0 auto 24px; font-size: clamp(2rem, 4.2vw, 3rem); }
+.appcut-landing .pricing .pricing-options { margin: 0 auto 16px; }
+.appcut-landing .bricks-comparison { --comparison-accent: var(--detail); }
+.appcut-landing .pricing-block > .pricing-note { max-width: 760px; margin: 16px auto 0; color: var(--text-secondary); text-align: center; font-size: 0.875rem; line-height: 1.6; }
+@media (max-width: 559px) {
+  .appcut-landing .pricing-block { padding: 48px 16px; }
+  .appcut-landing .pricing-block > #included-title { margin-top: 24px; padding-top: 24px; }
+}
+
+@media (min-width: 900px) {
+  .appcut-landing .pricing-block { padding-block: 80px; }
+  .appcut-landing .pricing-block > #included-title { padding-top: 48px; }
+}
+
+@media (min-width: 560px) and (max-width: 899px) {
+  .appcut-landing .pricing-options dt { min-height: 54px; align-content: center; }
+}
+
+/* Results first, then a full-width view of the editor that made them. */
+.appcut-landing .hero-results { position: relative; z-index: 3; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: center; width: min(100%, 860px); margin-inline: auto; padding: 16px 4px 28px; isolation: isolate; perspective: 1200px; --hero-side-rest-inset: 28%; --hero-side-rest-scale: .88; --hero-side-rest-tilt: 12deg; --hero-side-distance-ratio: .7; }
+/* A viewport stage outside the media's perspective context. The hero isolates
+   its negative paint layer, while copy, media and navigation stay in front. */
+.appcut-landing .hero { position: relative; z-index: 3; isolation: isolate; }
+.appcut-landing .hero-copy { position: relative; z-index: 4; }
+.appcut-landing .hero-ambient-glow { display: none; }
+@media (prefers-reduced-motion: no-preference) {
+  /* Keep the light around the media and fade it out before the headline. */
+  .appcut-landing .hero::before, .appcut-landing .hero-ambient-glow {
+    mask-image: radial-gradient(ellipse 72% 90vh at calc(var(--hero-spotlight-x, 50%) - 6vw) calc(var(--hero-spotlight-y, 80%) - 12vh), #000 12%, transparent 100%);
+    -webkit-mask-image: radial-gradient(ellipse 72% 90vh at calc(var(--hero-spotlight-x, 50%) - 6vw) calc(var(--hero-spotlight-y, 80%) - 12vh), #000 12%, transparent 100%);
+  }
+  .appcut-landing .hero::before {
+    content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+    opacity: var(--hero-spotlight-opacity, 0);
+    filter: blur(14px);
+    background:
+      radial-gradient(ellipse 78% 82% at 50% 42%, transparent 40%, rgba(20,56,84,.23) 100%),
+      radial-gradient(ellipse 42% 12% at calc(var(--hero-spotlight-x, 50%) + 3vw) calc(var(--hero-spotlight-y, 80%) + 2vh), rgba(255,235,200,.3), transparent 85%),
+      radial-gradient(ellipse 48% 34% at calc(var(--hero-spotlight-x, 50%) - 7vw) calc(var(--hero-spotlight-y, 80%) - 4vh), rgba(255,255,255,.9), rgba(255,225,169,.4) 24%, transparent 92%),
+      conic-gradient(from -60deg at var(--hero-spotlight-x, 50%) var(--hero-spotlight-y, 80%), transparent 0deg 9deg, rgba(75,144,201,.08) 18deg, transparent 24deg 31deg, rgba(255,245,220,.36) 37deg, transparent 41deg 43deg, rgba(255,230,180,.26) 52deg, rgba(255,230,180,.26) 58deg, transparent 72deg 87deg, rgba(75,144,201,.09) 101deg, transparent 120deg),
+      linear-gradient(120deg, #d7e9f8 0%, #f6f9ff 38%, #fff1dc 65%, #c7dfef 100%);
+  }
+  /* Two soft paint planes drift independently; only their transforms animate. */
+  .appcut-landing .hero-ambient-glow {
+    --hero-glow-warm: 255,221,159; --hero-glow-cool: 75,144,201; --hero-glow-shade: 20,56,84;
+    --hero-glow-drift: clamp(18px, 3vw, 36px); --hero-glow-near-duration: 12s; --hero-glow-far-duration: 28s;
+    --hero-glow-near-drift: clamp(32px, 6vw, 72px); --hero-glow-near-tilt: 1.1deg;
+    --hero-glow-sweep: conic-gradient(from -60deg at var(--hero-spotlight-x, 50%) var(--hero-spotlight-y, 80%), transparent 0deg 37deg, rgba(54,91,120,.06) 40deg, rgba(54,91,120,.22) 44deg, rgba(71,110,140,.1) 48deg, transparent 52deg 120deg);
+    display: block; position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none;
+    opacity: var(--hero-spotlight-opacity, 0);
+  }
+  .appcut-landing .hero-ambient-glow::before, .appcut-landing .hero-ambient-glow::after {
+    content: ""; position: absolute; inset: 0;
+    animation: hero-glow-near var(--hero-glow-near-duration) ease-in-out infinite;
+    /* Begin mid-cycle so the opening view is already gently moving. */
+    animation-delay: calc(var(--hero-glow-near-duration) * -.25);
+    transform-origin: var(--hero-spotlight-x, 50%) var(--hero-spotlight-y, 80%);
+    animation-play-state: var(--hero-glow-play-state, paused);
+  }
+  .appcut-landing .hero-ambient-glow::before {
+    /* Feather the drifting rays without filtering foreground media or copy. */
+    filter: blur(10px);
+    background:
+      radial-gradient(ellipse 23% 34% at calc(var(--hero-spotlight-x, 50%) - 11vw) calc(var(--hero-spotlight-y, 80%) - 8vh), rgba(var(--hero-glow-warm),.2), transparent 88%),
+      var(--hero-glow-sweep, none),
+      conic-gradient(from -60deg at var(--hero-spotlight-x, 50%) var(--hero-spotlight-y, 80%), transparent 0deg 31deg, rgba(var(--hero-glow-warm),.12) 37deg, transparent 41deg 43deg, rgba(var(--hero-glow-warm),.16) 52deg, rgba(var(--hero-glow-warm),.1) 61deg, transparent 74deg 90deg, rgba(var(--hero-glow-cool),.06) 101deg, transparent 120deg),
+      radial-gradient(ellipse 56% 48% at var(--hero-spotlight-x, 50%) var(--hero-spotlight-y, 80%), rgba(var(--hero-glow-warm),.16), transparent 85%);
+  }
+  .appcut-landing .hero-ambient-glow::after {
+    animation-name: hero-glow-far; animation-duration: var(--hero-glow-far-duration);
+    animation-delay: calc(var(--hero-glow-far-duration) * -.4);
+    background:
+      radial-gradient(ellipse 28% 40% at calc(var(--hero-spotlight-x, 50%) - 18vw) calc(var(--hero-spotlight-y, 80%) - 10vh), rgba(var(--hero-glow-shade),.13), transparent 100%),
+      radial-gradient(ellipse 24% 45% at calc(var(--hero-spotlight-x, 50%) + 24vw) calc(var(--hero-spotlight-y, 80%) - 28vh), rgba(var(--hero-glow-shade),.1), transparent 100%),
+      radial-gradient(ellipse 68% 56% at var(--hero-spotlight-x, 50%) var(--hero-spotlight-y, 80%), rgba(var(--hero-glow-cool),.18), transparent 90%);
+  }
+  @keyframes hero-glow-near {
+    0%, 100% { transform: translate3d(calc(var(--hero-glow-near-drift) * -1), calc(var(--hero-glow-near-drift) * .5), 0) rotate(calc(var(--hero-glow-near-tilt) * -1)); }
+    50% { transform: translate3d(var(--hero-glow-near-drift), calc(var(--hero-glow-near-drift) * -.5), 0) rotate(var(--hero-glow-near-tilt)); }
+  }
+  @keyframes hero-glow-far {
+    0%, 100% { transform: translate3d(calc(var(--hero-glow-drift) * .6), calc(var(--hero-glow-drift) * -.35), 0); }
+    50% { transform: translate3d(calc(var(--hero-glow-drift) * -.6), calc(var(--hero-glow-drift) * .35), 0); }
+  }
+  /* Grain fades through the haze on its own paint layer behind the foreground. */
+  .appcut-landing .hero::after {
+    --hero-grain-strength: .22;
+    --hero-grain-light-strength: .09;
+    --hero-grain-mask: radial-gradient(ellipse 72% 68% at var(--hero-spotlight-x, 50%) calc(var(--hero-spotlight-y, 80%) - 12vh), #000 8%, transparent 90%);
+    content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+    opacity: calc(var(--hero-spotlight-opacity, 0) * var(--hero-grain-light-strength));
+    mix-blend-mode: multiply;
+    background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22128%22%20height%3D%22128%22%3E%3Cfilter%20id%3D%22grain%22%3E%3CfeTurbulence%20type%3D%22fractalNoise%22%20baseFrequency%3D%220.85%22%20numOctaves%3D%223%22%20seed%3D%2223%22%20stitchTiles%3D%22stitch%22%2F%3E%3CfeColorMatrix%20type%3D%22saturate%22%20values%3D%220%22%2F%3E%3C%2Ffilter%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20filter%3D%22url%28%23grain%29%22%2F%3E%3C%2Fsvg%3E");
+    background-size: 128px 128px;
+    mask-image: var(--hero-grain-mask); -webkit-mask-image: var(--hero-grain-mask);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  :root[data-theme="dark"] .appcut-landing .hero-ambient-glow {
+    --hero-glow-warm: 233,187,122; --hero-glow-cool: 81,163,224; --hero-glow-shade: 0,0,0;
+    --hero-glow-near-duration: 18s; --hero-glow-near-drift: var(--hero-glow-drift); --hero-glow-near-tilt: .45deg; --hero-glow-sweep: none;
+  }
+  :root[data-theme="dark"] .appcut-landing .hero::before {
+    background:
+      radial-gradient(ellipse 78% 82% at 50% 42%, transparent 28%, rgba(0,0,0,.65) 100%),
+      radial-gradient(ellipse 42% 12% at calc(var(--hero-spotlight-x, 50%) + 3vw) calc(var(--hero-spotlight-y, 80%) + 2vh), rgba(122,181,213,.18), transparent 85%),
+      radial-gradient(ellipse 48% 34% at calc(var(--hero-spotlight-x, 50%) - 7vw) calc(var(--hero-spotlight-y, 80%) - 4vh), rgba(215,241,255,.5), rgba(50,145,211,.34) 24%, transparent 92%),
+      conic-gradient(from -60deg at var(--hero-spotlight-x, 50%) var(--hero-spotlight-y, 80%), transparent 0deg 9deg, rgba(81,163,224,.10) 18deg, transparent 24deg 31deg, rgba(215,241,255,.28) 37deg, transparent 41deg 43deg, rgba(233,187,122,.20) 52deg, rgba(233,187,122,.20) 58deg, transparent 72deg 87deg, rgba(81,163,224,.11) 101deg, transparent 120deg),
+      linear-gradient(120deg, #081729 0%, #142d46 38%, #282637 65%, #081a2b 100%);
+  }
+  :root[data-theme="dark"] .appcut-landing .hero::after {
+    opacity: calc(var(--hero-spotlight-opacity, 0) * var(--hero-grain-strength));
+    mix-blend-mode: soft-light;
+  }
+}
+.appcut-landing .hero-result { --media-frame-inset: 4px; min-width: 0; padding: var(--media-frame-inset); overflow: hidden; border: 1px solid var(--border); background: var(--surface); box-shadow: var(--shadow); }
+/* Hero and closing CTA media meet their rounded clip without a decorative frame. */
+.appcut-landing .hero .hero-result,
+.appcut-landing .cta-preview-layout .hero-result { --media-frame-inset: 0px; padding: 0; border: 0; background: transparent; }
+.appcut-landing .hero .hero-result > video,
+.appcut-landing .cta-preview-layout .hero-result > img { border-radius: inherit; }
+.appcut-landing .hero-result video { display: block; width: 100%; height: auto; object-fit: contain; }
+/* Inner cards own the resting tilt; outer slots own measured spacing and scroll separation. */
+.appcut-landing .hero-side-slot { --hero-exit-direction: -1; --hero-exit-distance: clamp(48px, 18vw, 220px); --hero-exit-blur: 6px; --hero-side-rest-shift: calc((1 - var(--hero-side-distance-ratio)) * (var(--hero-side-distance, 100%) - (1 - var(--hero-side-rest-scale)) * 50% - var(--hero-side-rest-inset))); transform: translateX(calc(-1 * var(--hero-exit-direction) * var(--hero-side-rest-shift))); min-width: 0; pointer-events: none; perspective: inherit; perspective-origin: calc(50% - var(--hero-exit-direction) * var(--hero-side-distance, 100%)) calc(50% + var(--hero-perspective-y, 6px)); }
+.appcut-landing .hero-side-right { --hero-exit-direction: 1; }
+.appcut-landing .hero-center-slot { --hero-center-scale: 1.08; position: relative; z-index: 2; min-width: 0; }
+.appcut-landing .hero-preview-traveler { transform-origin: center; }
+.appcut-landing .hero-result-center { z-index: 2; transform: scale(var(--hero-center-scale)); }
+.appcut-landing .hero-result-left { transform: translateX(var(--hero-side-rest-inset)) rotateY(var(--hero-side-rest-tilt)) scale(var(--hero-side-rest-scale)); transform-origin: right center; }
+.appcut-landing .hero-result-right { transform: translateX(calc(-1 * var(--hero-side-rest-inset))) rotateY(calc(-10 * var(--hero-side-rest-tilt))) scale(var(--hero-side-rest-scale)); transform-origin: left center; }
+.appcut-landing .result-section { display: block; }
+.appcut-landing .result-copy { max-width: 760px; margin: 0 auto 40px; text-align: center; }
+.appcut-landing .result-copy p { margin-inline: auto; margin-bottom: 0; }
+.appcut-landing .editor-composition { --editor-inset: 5%; position: relative; display: block; padding-block: var(--editor-inset); border: 1px solid transparent; border-radius: var(--media-radius); }
+.appcut-landing .editor-backdrop { position: absolute; inset: 0; overflow: hidden; border: 1px solid var(--border); background: var(--surface); box-shadow: var(--shadow); }
+.appcut-landing .editor-desktop { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.appcut-landing .editor-app { position: relative; left: var(--editor-inset); width: calc(100% - var(--editor-inset) * 2); height: auto; transform: none; }
+/* Keep the existing canvas size and its center 3.75% of frame width above the image center. */
+.appcut-landing .editor-canvas { position: absolute; left: 21.03125%; top: 50%; width: 57.9375%; height: auto; aspect-ratio: 618 / 361; margin-top: -3.75%; transform: translateY(-50%); }
+.appcut-landing .editor-preview-target { position: absolute; left: 50%; top: 50%; height: 82%; aspect-ratio: 886 / 1920; transform: translate(-50%, -50%); }
+.appcut-landing .editor-preview-static { width: 100%; height: 100%; object-fit: contain; }
+@media (prefers-reduced-motion: no-preference) {
+  .appcut-landing .hero-preview-traveler { transform: translate(var(--preview-x, 0px), var(--preview-y, 0px)) scale(var(--preview-scale, 1)); }
+  .appcut-landing .is-handoff-ready .hero-side-slot { transform: translateX(calc(var(--hero-exit-direction) * ((var(--hero-separation-progress, 0) - 1) * var(--hero-side-rest-shift) + var(--handoff-progress) * var(--hero-exit-distance)))); opacity: calc(1 - var(--handoff-progress)); filter: blur(calc(var(--handoff-progress) * var(--hero-exit-blur))); }
+  .appcut-landing .is-handoff-ready .result-copy h2 { --enter-progress: var(--handoff-title); --enter-filter: var(--handoff-title-filter); }
+  .appcut-landing .is-handoff-ready .result-copy p { --enter-progress: var(--handoff-subtitle); --enter-filter: var(--handoff-subtitle-filter); }
+  .appcut-landing .is-handoff-ready .editor-backdrop { --enter-progress: var(--handoff-desktop); --enter-filter: var(--handoff-desktop-filter); }
+  .appcut-landing .is-handoff-ready .editor-app { --enter-progress: var(--handoff-app); transform: perspective(1200px) rotateX(var(--editor-app-rotation, 0deg)); filter: var(--editor-app-filter, none); }
+  .appcut-landing .is-handoff-ready .result-section :is(.result-copy h2, .result-copy p, .editor-backdrop, .editor-app) { opacity: var(--enter-progress); }
+  /* Blur image pixels inside the clip, never the backdrop's border and shadow. */
+  .appcut-landing .is-handoff-ready .result-section :is(.result-copy h2, .result-copy p, .editor-desktop) { filter: var(--enter-filter); }
+  .appcut-landing .is-handoff-ready .editor-preview-static { visibility: hidden; }
+}
+@media (max-width: 899px) {
+  .appcut-landing .hero-results { --hero-side-rest-scale: .9; --hero-side-rest-tilt: 6deg; }
+}
+@media (max-width: 559px) {
+  /* Side-to-center distance: (.72 + 1.35) / (2 * .72). */
+  .appcut-landing .hero-results { --hero-side-distance: 143.75%; grid-template-columns: minmax(0, .72fr) minmax(0, 1.35fr) minmax(0, .72fr); padding-block: 12px 20px; --hero-perspective-y: 4px; }
+  .appcut-landing .hero-result { --media-frame-inset: 2px; }
+  .appcut-landing .hero-results { --hero-side-rest-scale: .94; --hero-side-rest-tilt: 3deg; --hero-side-rest-inset: 8%; --hero-side-distance-ratio: .85; }
+  .appcut-landing .result-copy { margin-bottom: 28px; }
+}
+
+/* Top hero fan: mirrored transforms and one shared inset keep projected gaps equal.
+   Keep the closing CTA on its existing independent layout. */
+.appcut-landing .hero { --hero-cta-space: clamp(40px, 5vw, 64px); row-gap: var(--hero-cta-space); align-content: start; }
+.appcut-landing .hero .hero-results { --hero-fan-side-track: .68fr; --hero-fan-drop: 27.205882%; --hero-side-distance: 123.5294118%; --hero-side-rest-scale: 1; grid-template-columns: minmax(0, var(--hero-fan-side-track)) minmax(0, 1fr) minmax(0, var(--hero-fan-side-track)); align-items: start; width: min(100%, 1080px); padding: 0 4.5% 28px; }
+.appcut-landing .hero .hero-results,
+.appcut-landing .cta-preview-layout { --hero-fan-perspective: 1600px; --hero-side-rest-inset: 0%; --hero-side-rest-tilt: -28deg; --hero-side-rest-roll: 0deg; --hero-side-distance-ratio: .92; perspective: var(--hero-fan-perspective); }
+.appcut-landing .hero .hero-center-slot { --hero-center-scale: 1; }
+.appcut-landing .hero .hero-side-slot { margin-top: var(--hero-fan-drop); }
+.appcut-landing .hero .hero-result-left,
+.appcut-landing .cta-preview-layout .hero-result-left { transform: translateX(var(--hero-side-rest-inset)) rotateY(var(--hero-side-rest-tilt)) rotateZ(var(--hero-side-rest-roll)) scale(var(--hero-side-rest-scale)); }
+.appcut-landing .hero .hero-result-right,
+.appcut-landing .cta-preview-layout .hero-result-right { transform: translateX(calc(-1 * var(--hero-side-rest-inset))) rotateY(calc(-1 * var(--hero-side-rest-tilt))) rotateZ(calc(-1 * var(--hero-side-rest-roll))) scale(var(--hero-side-rest-scale)); }
+
+/* Center these section titles and their introductions. */
+.appcut-landing #features .section-heading,
+.appcut-landing .product-tour > .section-heading { max-width: none; }
+.appcut-landing #features-title { max-width: 800px; margin-inline: auto; }
+.appcut-landing #tour-title { max-width: 900px; margin-inline: auto; }
+.appcut-landing :is(#features-title, #tour-title, #pricing-title, #included-title) { text-align: center; }
+@media (min-width: 900px) {
+  .appcut-landing #tour-title { max-width: 760px; }
+}
+
+.appcut-landing #features .section-heading > p,
+.appcut-landing .product-tour > .section-heading > p { margin-inline: auto; text-align: center; }
+
+/* A resident pair of workflow stills crossfades inside one rounded sticky frame. */
+#workflow .workflow-media { opacity: 1; transform: none; transition: none; }
+#workflow .workflow-frames { display: grid; position: relative; overflow: hidden; border: 1px solid var(--border); background: var(--surface); box-shadow: var(--shadow); }
+#workflow .workflow-frame { grid-area: 1 / 1; position: absolute; left: 0; top: 0; min-width: 0; width: 100%; opacity: 0; transition: opacity 420ms var(--ease); pointer-events: none; }
+#workflow .workflow-frame.is-active { position: relative; z-index: 1; opacity: 1; pointer-events: auto; }
+#workflow .workflow-frame .feature-media-image { border: 0; border-radius: 0; box-shadow: none; }
+#workflow .workflow-step { opacity: 1; filter: none; transform: none; }
+@media (min-width: 900px) and (prefers-reduced-motion: no-preference) {
+  #workflow .workflow-step h3 { color: var(--text-secondary); transition: color 300ms var(--ease); }
+  #workflow .workflow-step.is-active h3 { color: var(--text); }
+  #workflow .workflow-step .feature-title-icon { opacity: .6; transition: opacity 300ms var(--ease); }
+  #workflow .workflow-step.is-active .feature-title-icon { opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #workflow .workflow-layout { display: block; }
+  #workflow .workflow-media { display: none; }
+  #workflow .workflow-steps { gap: 72px; }
+  #workflow .workflow-step { display: block; min-height: 0; }
+  #workflow .mobile-workflow-media-wrap { display: block; }
+}
+
+/* Keep the center card solid above the sides; blur pixels, never the media frame. */
+@media (prefers-reduced-motion: no-preference) {
+  .appcut-landing #features.is-placement-ready .capability-grid { isolation: isolate; }
+  .appcut-landing #features.is-placement-ready :is(.section-heading > h2, .section-heading > p, .capability-grid > article) { opacity: var(--placement-opacity); }
+  .appcut-landing #features.is-placement-ready :is(.section-heading > h2, .section-heading > p, .capability-grid > article > p, .capability-grid > article > h3, .capability-media > img) { filter: var(--placement-filter); }
+  .appcut-landing #features.is-placement-ready .capability-grid > article { z-index: 1; transform: translate(var(--placement-x), var(--placement-y)) scale(var(--placement-scale)); }
+  .appcut-landing #features.is-placement-ready .capability-grid > article:nth-child(2) { z-index: 2; opacity: 1; background: var(--bg); }
+  .appcut-landing #features.is-placement-ready :focus-within { opacity: 1; filter: none; }
+}
+
+/* Custom device drawings in one responsive row. */
+.appcut-landing .device-support { --device-icon-height: 26px; --device-icon-fill: color-mix(in srgb, var(--text) 12%, var(--surface)); display: flex; flex-wrap: wrap; gap: 16px; margin: 24px 0; padding: 0; list-style: none; }
+.appcut-landing .device-support li { min-width: 0; margin: 0; padding: 0; }
+.appcut-landing .device-support li::before { display: none; }
+.appcut-landing .device-support img { display: block; width: auto; height: var(--device-icon-height); margin-bottom: 0; object-fit: contain; }
+
+/* Intrinsic media must not widen grid tracks or the mobile layout viewport. */
+html.appcut-page, .appcut-landing { overflow-x: clip; }
+.appcut-landing { width: 100%; max-width: 100%; }
+.appcut-landing :is(main, .hero > *, .workflow-layout > *, .workflow-steps > *, .product-stories > *, .capability-grid > *, .pricing-options > *, .founder-panel > *) { min-width: 0; }
+.appcut-landing :is(.workflow-frames, .mobile-workflow-media-wrap) { min-width: 0; max-width: 100%; }
+.appcut-landing .pricing-options dd:not(.plan-detail) { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: flex-end; column-gap: 4px; }
+.appcut-landing .pricing-options dd > span { margin-left: 0; }
+@media (min-width: 560px) {
+  .appcut-landing .pricing-options dd:not(.plan-detail) { justify-content: center; }
+}
+
+/* Still-only closing previews share hero geometry, but never join its scroll handoff. */
+.appcut-landing .cta-preview-mask {
+  position: relative; width: min(100%, 860px); aspect-ratio: 2.57; margin: 48px auto 0; pointer-events: none;
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 30%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 0%, #000 30%, transparent 100%);
+  -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat;
+  -webkit-mask-size: 100% 100%; mask-size: 100% 100%;
+}
+.appcut-landing .cta-preview-mask > .cta-preview-layout { position: absolute; inset: 0 0 auto; width: 100%; margin: 0; padding-top: clamp(12px, 4vw, 32px); }
+.appcut-landing .cta-preview-slot { min-width: 0; --hero-exit-direction: -1; --hero-side-rest-shift: calc((1 - var(--hero-side-distance-ratio)) * (var(--hero-side-distance, 100%) - (1 - var(--hero-side-rest-scale)) * 50% - var(--hero-side-rest-inset))); transform: translateX(calc(-1 * var(--hero-exit-direction) * var(--hero-side-rest-shift))); perspective: inherit; perspective-origin: calc(50% - var(--hero-exit-direction) * var(--hero-side-distance, 100%)) calc(50% + var(--hero-perspective-y, 6px)); }
+.appcut-landing .cta-preview-right { --hero-exit-direction: 1; }
+.appcut-landing .cta-preview-center { position: relative; z-index: 2; --hero-center-scale: 1.08; transform: none; }
+.appcut-landing [data-cta-preview] { transform-origin: center; }
+.appcut-landing .cta-preview-layout img { display: block; width: 100%; height: auto; }
+@media (max-width: 559px) {
+  .appcut-landing .cta-preview-mask { aspect-ratio: 1.77; }
+}
+
+/* Without JavaScript, show both workflow stills alongside their own descriptions. */
+html:not(.js) #workflow .workflow-layout { display: block; }
+html:not(.js) #workflow .workflow-media { display: none; }
+html:not(.js) #workflow .workflow-steps { gap: 72px; }
+html:not(.js) #workflow .workflow-step { display: block; min-height: 0; }
+html:not(.js) #workflow .mobile-workflow-media-wrap { display: block; }
+
+.appcut-landing .scene-clips > .section-heading { max-width: 760px; margin: 0 auto 40px; text-align: center; }
+.appcut-landing .scene-clips > .section-heading p { margin-inline: auto; }
+.appcut-landing .scene-clips .scene-clips-eyebrow,
+.appcut-landing .feature-bento-heading > .feature-bento-eyebrow { margin-inline: auto; margin-bottom: 12px; color: var(--detail); font-size: .875rem; font-weight: 650; line-height: 1.5; }
+.appcut-landing .scene-clips-media { min-width: 0; overflow: hidden; }
+.appcut-landing .scene-clips-window { position: relative; left: var(--editor-inset); width: calc(100% - var(--editor-inset) * 2); overflow: hidden; border-radius: var(--media-radius); }
+.appcut-landing .scene-clips-media video { display: block; width: 100%; height: auto; object-fit: contain; }
+
+.appcut-landing .feature-bento-heading { max-width: 760px; margin: 0 auto 40px; text-align: center; }
+.appcut-landing .feature-bento-subtitle { max-width: 52ch; margin: 0 auto; }
+.appcut-landing .feature-bento-grid { display: grid; grid-template-columns: minmax(0, 1fr); grid-auto-rows: auto; gap: 16px; }
+/* A light tinted tile keeps the supplied black artwork legible in either theme. */
+.appcut-landing .feature-bento-icon { display: block; width: 44px; height: 44px; padding: 10px; object-fit: contain; margin-bottom: 20px; border: 1px solid var(--border); border-radius: 14px; background: color-mix(in srgb, var(--detail) 10%, #fff); box-shadow: var(--shadow); }
+@media (min-width: 769px) {
+  .appcut-landing .feature-bento-heading { margin-bottom: 64px; }
+  .appcut-landing .feature-bento-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+  .appcut-landing .feature-bento-wide { grid-column: span 2; }
+}
+/* The whole workflow card pins; compact or unavailable presentations stay in normal flow. */
+.appcut-landing #workflow .workflow-layout { display: block; }
+.appcut-landing #workflow .workflow-media { display: none; position: static; }
+.appcut-landing #workflow .workflow-steps { gap: 72px; }
+.appcut-landing #workflow .workflow-step { display: block; min-height: 0; }
+.appcut-landing #workflow .mobile-workflow-media-wrap { display: block; }
+.appcut-landing #workflow [data-workflow-nav]:focus-visible { outline: 2px solid var(--detail); outline-offset: 4px; border-radius: 4px; }
+@media (min-width: 900px) and (prefers-reduced-motion: no-preference) {
+  .appcut-landing #workflow.is-workflow-pinned { min-height: calc(var(--workflow-pin-card-height) + var(--workflow-pin-distance) + var(--workflow-pin-bottom-space)); scroll-margin-top: var(--workflow-pin-top); }
+  .appcut-landing #workflow.is-workflow-pinned > .shell { position: sticky; top: var(--workflow-pin-top, 98px); padding-block: clamp(24px, 4vh, 48px); }
+  .appcut-landing #workflow.is-workflow-pinned .workflow-heading { margin-bottom: clamp(24px, 4vh, 40px); }
+  .appcut-landing #workflow.is-workflow-pinned .workflow-layout { display: grid; row-gap: 16px; align-items: center; }
+  .appcut-landing #workflow.is-workflow-pinned .workflow-media { display: contents; }
+  .appcut-landing #workflow.is-workflow-pinned .workflow-progress { grid-area: 1 / 1; margin-bottom: 0; }
+  .appcut-landing #workflow.is-workflow-pinned .workflow-frames { grid-area: 2 / 1; }
+  .appcut-landing #workflow.is-workflow-pinned .workflow-steps { grid-area: 2 / 2; gap: 0; align-items: center; }
+  .appcut-landing #workflow.is-workflow-pinned .workflow-step { grid-area: 1 / 1; opacity: 0; visibility: hidden; pointer-events: none; transition: opacity 420ms var(--ease), visibility 0s 420ms; }
+  .appcut-landing #workflow.is-workflow-pinned .workflow-step.is-active { opacity: 1; visibility: visible; pointer-events: auto; transition-delay: 0s; }
+  .appcut-landing #workflow.is-workflow-pinned .mobile-workflow-media-wrap { display: none; }
+}
+
+.appcut-landing .pricing-block > .comparison-note { max-width: 760px; margin: 0 auto 24px; color: var(--text-secondary); text-align: center; font-size: .875rem; line-height: 1.6; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .appcut-landing .product-story.is-story-ready .story-copy-content { filter: var(--story-filter); }
+  .appcut-landing .product-story.is-story-ready .story-media { opacity: var(--story-progress); transform: translateX(var(--story-x)); }
+}
+.appcut-landing .story-copy-content { display: flow-root; max-width: 100%; }
+
+.appcut-landing { --shadow: var(--bricks-shadow-raised); }
+.appcut-landing .cta-preview-mask { --shadow: var(--cta-inner-shadow); }
+
+/* Center only the remaining content copy in the existing smallest layout. */
+@media (max-width: 559px) {
+  .appcut-landing #workflow .workflow-step,
+  .appcut-landing #features .section-heading,
+  .appcut-landing #features .capability-grid > article,
+  .appcut-landing .product-tour > .section-heading,
+  .appcut-landing .product-tour .story-copy { text-align: center; }
+  .appcut-landing #workflow .workflow-step > p,
+  .appcut-landing #workflow .workflow-step > .feature-title-icon { margin-inline: auto; }
+}
+
+/* Templates remain an inline gallery until real project files are supplied. */
+.appcut-landing .scene-clips .templates-link { display: inline-block; margin-top: 8px; color: var(--detail); font-weight: 650; }
+.appcut-landing .templates { padding-top: 0; scroll-margin-top: 112px; }
+/* Keep fragment landing focus without outlining the entire section. */
+.appcut-landing #templates:focus { outline: none; }
+.appcut-landing .templates > .section-heading { max-width: 760px; margin: 0 auto 40px; text-align: center; }
+.appcut-landing .templates > .section-heading > p { margin-inline: auto; }
+.appcut-landing .templates .template-notice { font-size: .875rem; }
+.appcut-landing .template-gallery { display: grid; grid-template-columns: minmax(0, 1fr); gap: 36px 24px; margin: 0; padding: 0; list-style: none; }
+.appcut-landing .template-card { display: grid; align-content: start; gap: 14px; min-width: 0; }
+.appcut-landing .template-media { overflow: hidden; aspect-ratio: 1; border: 1px solid var(--border); background: var(--surface); box-shadow: var(--shadow); }
+.appcut-landing .template-preview { display: block; width: 100%; height: auto; object-fit: contain; }
+.appcut-landing .template-card h3 { margin: 0; font-size: 1.25rem; line-height: 1.2; }
+.appcut-landing .template-card > .coming-soon-label { justify-self: start; }
+.appcut-landing .template-share { max-width: 760px; margin: 36px auto 0; color: var(--text-secondary); }
+.appcut-landing .template-share > summary { width: fit-content; margin-inline: auto; padding: 12px; color: var(--detail); font-weight: 650; cursor: pointer; }
+.appcut-landing .template-share > summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 8px; }
+.appcut-landing .template-share-content { margin-top: 24px; text-align: left; }
+.appcut-landing .template-share-content > p { margin-bottom: 16px; }
+@media (min-width: 560px) { .appcut-landing .template-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 900px) { .appcut-landing .template-gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 559px) {
+  .appcut-landing .template-card { text-align: center; }
+  .appcut-landing .template-card > .coming-soon-label { justify-self: center; }
+}
+
+/* Preview frames reuse the editor backdrop's responsive 32px / 20px clip. */
+.appcut-landing .hero-result,
+.appcut-landing .editor-backdrop,
+.appcut-landing .editor-preview-target,
+.appcut-landing .workflow-frames,
+.appcut-landing .mobile-workflow-media-wrap,
+.appcut-landing .scene-clips-media,
+.appcut-landing .capability-media,
+.appcut-landing .story-media,
+.appcut-landing .template-media { overflow: hidden; border-radius: var(--media-radius); }
+/* Move still-image framing to its clip owner, retaining the same border and shadow. */
+.appcut-landing .story-media,
+.appcut-landing .mobile-workflow-media-wrap { border: 1px solid var(--border); background: var(--surface); box-shadow: var(--shadow); }
+.appcut-landing .story-media > .feature-media-image,
+.appcut-landing .mobile-workflow-media-wrap > .feature-media-image { border: 0; border-radius: 0; box-shadow: none; }
+/* Padded previews derive concentric inner corners. */
+.appcut-landing .hero-result > video,
+.appcut-landing .cta-preview-layout img { border-radius: calc(var(--media-radius) - var(--media-frame-inset) - 1px); }
+
+/* Keep the linked release workflow readable even when its media is mid-reveal. */
+.appcut-landing.launch-polish .product-tour .product-story.is-story-ready .story-copy-content { filter: none; }
+.appcut-landing.launch-polish #update-preview { scroll-margin-top: 90px; }
+.appcut-landing.launch-polish .hero-lede { max-width: 40ch; }
+.appcut-landing.launch-polish .hero-actions,
+.appcut-landing.launch-polish .bricks-cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 8px 20px;
+}
+.appcut-landing.launch-polish .hero-workflow-link {
+  color: var(--text);
+  text-decoration-thickness: .08em;
+  text-underline-offset: .24em;
+}
+.appcut-landing.launch-polish .hero-workflow-link,
+.appcut-landing.launch-polish .cta-plan-link {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  gap: .42em;
+  padding-inline: 8px;
+  font-size: .9375rem;
+  font-weight: 650;
+  text-align: center;
+}
+.appcut-landing.launch-polish .hero-actions :focus-visible,
+.appcut-landing.launch-polish .download-button:not(.bricks-cta-button):focus-visible,
+.appcut-landing.launch-polish .cta-plan-link:focus-visible {
+  outline: 3px solid var(--detail);
+  outline-offset: 4px;
+  border-radius: 8px;
+}
+.appcut-landing.launch-polish .hero-actions :focus-visible { animation: none; }
+.appcut-landing.launch-polish .cta-plan-link { color: var(--cta-text); }
+.appcut-landing.launch-polish .cta-plan-link:focus-visible { outline-color: var(--cta-text); }
+.appcut-landing.launch-polish .hero .download-button { font-size: 1rem; }
+#hero-email { scroll-margin-top: 90px; }
+.appcut-landing.launch-polish .hero-side-still { display: block; width: 100%; height: auto; }
+.appcut-landing.launch-polish .release-eyebrow,
+.appcut-landing.launch-polish .release-step {
+  color: var(--detail);
+  font-weight: 700;
+  font-size: .875rem;
+  margin-bottom: 10px;
+}
+.appcut-landing.launch-polish .product-tour + .delivery { margin-top: 0; padding-top: 0; }
+.appcut-landing.launch-polish .product-tour { padding-bottom: clamp(36px, 6vw, 88px); }
+.appcut-landing.launch-polish .download-caption { max-width: 42ch; text-wrap: pretty; }
+@media (max-width: 520px) {
+  .appcut-landing.launch-polish .hero-actions { flex-direction: column; }
+  .appcut-landing.launch-polish .hero h1 { font-size: clamp(2.15rem, 10vw, 3.25rem); }
+  .appcut-landing.launch-polish .download-caption { max-width: 32ch; margin-top: 8px; }
+}

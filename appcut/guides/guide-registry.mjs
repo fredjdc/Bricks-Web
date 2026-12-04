@@ -1,0 +1,62 @@
+export const guideRegistry = [
+  {
+    slug: "getting-started",
+    icon: "monitor-play",
+    title: "Getting started with AppCut",
+    summary: "Follow the AppCut walkthrough from import to App Store Connect upload.",
+    kind: "product-guide",
+    primaryTopic: "plan",
+    tags: ["plan", "capture", "edit", "deliver"],
+    aliases: ["quick start", "tutorial", "walkthrough", "drop", "edit", "upload", "first project"],
+    locale: "en",
+    reviewedDate: "2026-07-18",
+    owner: "Bricks Apps",
+    status: "published",
+    featured: true
+  },
+  {
+    slug: "effective-app-preview",
+    icon: "film-slate",
+    title: "App Preview essentials",
+    summary: "Plan your story, capture the app, and check the finished video against Apple’s requirements.",
+    kind: "guide",
+    primaryTopic: "plan",
+    tags: ["plan", "capture", "edit", "deliver"],
+    aliases: ["story", "muted", "specifications", "upload", "complete workflow"],
+    locale: "en",
+    reviewedDate: "2026-07-17",
+    owner: "Bricks Apps",
+    status: "published",
+    featured: false
+  },
+  {
+    slug: "app-preview-assets",
+    icon: "camera",
+    title: "Prepare App Preview footage and audio",
+    summary: "Set up your app and capture the recordings, screenshots, and audio you’ll need.",
+    kind: "guide",
+    primaryTopic: "capture",
+    tags: ["plan", "capture"],
+    aliases: ["assets", "screen recordings", "screenshots", "voice over", "localization", "privacy", "source material"],
+    locale: "en",
+    reviewedDate: "2026-07-17",
+    owner: "Bricks Apps",
+    status: "published",
+    featured: false
+  },
+  {
+    slug: "video-editing-app-preview",
+    icon: "sliders-horizontal",
+    title: "Edit an App Preview for clarity",
+    summary: "Use cuts, captions, and transitions to make your app easy to follow.",
+    kind: "guide",
+    primaryTopic: "edit",
+    tags: ["edit", "deliver"],
+    aliases: ["cuts", "captions", "pacing", "transitions", "audio", "muted", "export", "believable video"],
+    locale: "en",
+    reviewedDate: "2026-07-17",
+    owner: "Bricks Apps",
+    status: "published",
+    featured: false
+  }
+];

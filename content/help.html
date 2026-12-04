@@ -1,0 +1,610 @@
+<div style="background:var(--b-bg);min-height:100vh;overflow:hidden">
+  <main id="main" tabindex="-1">
+    <section id="top" style="position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;background:var(--b-bg)" class="help-hero">
+      <div style="position:absolute;inset:0;pointer-events:none;opacity:0.5;background:radial-gradient(ellipse 700px 400px at 50% 20%, color-mix(in srgb, var(--b-text) 4%, transparent), transparent 60%)"></div>
+      <div class="reveal editorial-gutter" style="position:relative;z-index:2;max-width:800px;margin:0 auto;text-align:center">
+        <div style="display:inline-block;padding:6px 14px;border-radius:100px;background:var(--b-bg-elevated);box-shadow:var(--emboss-soft);font-size:12px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--b-text-2)" class="editorial-badge">Support</div>
+        <h1 style="font-weight:900;letter-spacing:-0.04em;line-height:1.02;margin:0 0 20px" class="help-title">Help center</h1>
+        <p style="line-height:1.6;color:var(--b-text-2);margin:0 auto;max-width:480px" class="help-lede">Learn to plan a mortgage with Bricks Calc or manage documents with Bricks Scan.</p>
+      </div>
+    </section>
+    <section style="max-width:800px;margin:0 auto" class="help-content">
+      <div class="reveal">
+        <div style="display:flex;align-items:center;gap:16px" class="help-divider">
+          <div style="flex:1;height:1px;background:var(--b-border)"></div>
+          <div style="padding:6px 18px;border-radius:100px;background:var(--b-bg-elevated);box-shadow:var(--emboss-soft);border:1px solid var(--b-border);font-size:13px;font-weight:700;letter-spacing:0.02em;color:#007AFF;white-space:nowrap">Bricks Calc</div>
+          <div style="flex:1;height:1px;background:var(--b-border)"></div>
+        </div>
+      </div>
+      <div class="reveal" style="transition-delay:0.05s">
+        <details class="help-topic">
+          <summary class="help-topic-summary"><span style="font-weight:700;letter-spacing:-0.01em;color:var(--b-text)" class="help-topic-title">Simulator</span><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></summary>
+
+            <div class="help-topic-content">
+              <p style="font-size:15px;line-height:1.6;color:var(--b-text-2);margin:0 0 24px">Complete each of the three steps to unlock the next.</p>
+              <div style="margin-bottom:28px">
+                <h3 style="font-weight:700;letter-spacing:-0.01em;color:var(--b-text);margin:0 0 12px" class="help-group-title">Step 1 — Property</h3>
+                <div style="display:flex;flex-direction:column;gap:10px">
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Currency</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Choose a currency in the top bar. Set the default in Settings.</p>
+                  </div>
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Home price</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Enter the property price. Calculations update as you type.</p>
+                  </div>
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Down payment</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Enter a down payment or choose 10%, 12.5%, 15%, 20%, 25%, or 30%. The simulator subtracts it from the home price to calculate the loan amount.</p>
+                  </div>
+                </div>
+              </div>
+              <div style="margin-bottom:28px">
+                <h3 style="font-weight:700;letter-spacing:-0.01em;color:var(--b-text);margin:0 0 12px" class="help-group-title">Step 2 — Loan terms</h3>
+                <div style="display:flex;flex-direction:column;gap:10px">
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Interest rate</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Enter your lender’s annual interest rate (%).</p>
+                  </div>
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Loan term</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Choose years or months. Pick 10, 15, 20, 25, or 30 years, or enter the exact term in months.</p>
+                  </div>
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Disbursement date</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Enter the disbursement date to set the amortization schedule dates.</p>
+                  </div>
+                </div>
+              </div>
+              <div style="margin-bottom:28px">
+                <h3 style="font-weight:700;letter-spacing:-0.01em;color:var(--b-text);margin:0 0 12px" class="help-group-title">Step 3 — Taxes &amp; insurance (optional)</h3>
+                <p style="font-size:15px;line-height:1.6;color:var(--b-text-2);margin:0 0 14px">Turn on "Include taxes and insurance" to add these costs to the monthly payment. Enter an annual percentage or a fixed monthly amount.</p>
+                <div style="display:flex;flex-direction:column;gap:10px">
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Life insurance</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Annual percentage of the loan balance, or a fixed monthly amount.</p>
+                  </div>
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Home insurance</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Annual percentage of the home value, or a fixed monthly amount.</p>
+                  </div>
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Property tax</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Annual percentage of the home value, or a fixed monthly amount.</p>
+                  </div>
+                </div>
+              </div>
+              <div style="margin-top:4px">
+                <h3 style="font-weight:700;letter-spacing:-0.01em;color:var(--b-text);margin:0 0 12px" class="help-group-title">Tips</h3>
+                <ul style="padding-left:20px;margin:0;list-style-type:disc;color:var(--b-text-2)">
+                  <li style="font-size:14px;line-height:1.6;margin-bottom:6px">The calculator automatically validates fields before calculating.</li>
+                  <li style="font-size:14px;line-height:1.6;margin-bottom:6px">Required fields must be completed before advancing to the next step.</li>
+                  <li style="font-size:14px;line-height:1.6;margin-bottom:6px">Results can be saved for later comparison or reference from Files.</li>
+                  <li style="font-size:14px;line-height:1.6;margin-bottom:6px">The default currency and interest rate are configured in Settings.</li>
+                </ul>
+              </div>
+            </div>
+
+        </details>
+      </div>
+      <div class="reveal" style="transition-delay:0.1s">
+        <details class="help-topic">
+          <summary class="help-topic-summary"><span style="font-weight:700;letter-spacing:-0.01em;color:var(--b-text)" class="help-topic-title">Results</span><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></summary>
+
+            <div class="help-topic-content">
+              <p style="font-size:15px;line-height:1.6;color:var(--b-text-2);margin:0 0 24px">Review your mortgage totals, payment breakdown, and amortization schedule.</p>
+              <div style="margin-bottom:28px">
+                <h3 style="font-weight:700;letter-spacing:-0.01em;color:var(--b-text);margin:0 0 12px" class="help-group-title">Main metrics</h3>
+                <div style="display:flex;flex-direction:column;gap:10px">
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Monthly payment</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Total monthly payment, with an optional breakdown of principal and interest, insurance, and taxes.</p>
+                  </div>
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Loan details</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Total interest, loan amount, down payment, home price, and term.</p>
+                  </div>
+                </div>
+              </div>
+              <div style="margin-bottom:28px">
+                <h3 style="font-weight:700;letter-spacing:-0.01em;color:var(--b-text);margin:0 0 12px" class="help-group-title">Charts</h3>
+                <div style="display:flex;flex-direction:column;gap:10px">
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Loan progress</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Percentage of principal paid to date.</p>
+                  </div>
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Monthly expenses breakdown</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Monthly payment by component: principal and interest, insurance, and taxes.</p>
+                  </div>
+                </div>
+              </div>
+              <div style="margin-bottom:28px">
+                <h3 style="font-weight:700;letter-spacing:-0.01em;color:var(--b-text);margin:0 0 12px" class="help-group-title">Rental income</h3>
+                <p style="font-size:15px;line-height:1.6;color:var(--b-text-2);margin:0 0 14px">Tap "Add rental income" to see your monthly cost after rent.</p>
+                <div style="display:flex;flex-direction:column;gap:10px">
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Monthly income</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Estimated monthly rental amount.</p>
+                  </div>
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Vacancy rate</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Percentage of time without a tenant. Bricks Calc uses it to estimate net rental income.</p>
+                  </div>
+                </div>
+              </div>
+              <div style="margin-bottom:28px">
+                <h3 style="font-size:17px;font-weight:700;letter-spacing:-0.01em;color:var(--b-text);margin:0 0 12px">Amortization schedule</h3>
+                <p style="font-size:14px;line-height:1.6;color:var(--b-text-2);margin:0">See principal, interest, and remaining balance for each payment. Tap "Jump to current" to find the active payment.</p>
+              </div>
+              <div style="margin-bottom:28px">
+                <h3 style="font-weight:700;letter-spacing:-0.01em;color:var(--b-text);margin:0 0 12px" class="help-group-title">Actions</h3>
+                <div style="display:flex;flex-direction:column;gap:10px">
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Edit</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Return to the simulator to edit your inputs.</p>
+                  </div>
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Save</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Name and save your calculation in Files.</p>
+                  </div>
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Share</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Share your results as an image.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+        </details>
+      </div>
+      <div class="reveal" style="transition-delay:0.15000000000000002s">
+        <details class="help-topic">
+          <summary class="help-topic-summary"><span style="font-weight:700;letter-spacing:-0.01em;color:var(--b-text)" class="help-topic-title">Prepayment calculator</span><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></summary>
+
+            <div class="help-topic-content">
+              <p style="font-size:15px;line-height:1.6;color:var(--b-text-2);margin:0 0 24px">See how one-time or recurring extra payments affect interest and loan length.</p>
+              <div style="margin-bottom:28px">
+                <h3 style="font-weight:700;letter-spacing:-0.01em;color:var(--b-text);margin:0 0 12px" class="help-group-title">Setting up a prepayment</h3>
+                <div style="display:flex;flex-direction:column;gap:10px">
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Starting installment</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Choose when extra payments start. The payment number and month appear above the slider.</p>
+                  </div>
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Amount</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Enter the extra amount to apply each time.</p>
+                  </div>
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Repeat</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Choose Once for a single extra payment or Monthly to repeat it from the selected payment onward.</p>
+                  </div>
+                </div>
+              </div>
+              <div style="margin-bottom:28px">
+                <h3 style="font-weight:700;letter-spacing:-0.01em;color:var(--b-text);margin:0 0 12px" class="help-group-title">Ends</h3>
+                <p style="font-size:15px;line-height:1.6;color:var(--b-text-2);margin:0 0 14px">Choose when the recurring prepayment stops:</p>
+                <div style="display:flex;flex-direction:column;gap:10px">
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Until payoff</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Keep making extra payments until the loan is paid off.</p>
+                  </div>
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Installment</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Use the slider to choose the last payment that includes the extra amount.</p>
+                  </div>
+                </div>
+              </div>
+              <div style="margin-bottom:28px">
+                <h3 style="font-weight:700;letter-spacing:-0.01em;color:var(--b-text);margin:0 0 12px" class="help-group-title">Type</h3>
+                <p style="font-size:15px;line-height:1.6;color:var(--b-text-2);margin:0 0 14px">Choose how the extra payment is applied:</p>
+                <div style="display:flex;flex-direction:column;gap:10px">
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Reduce term</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Keep your regular payment amount and pay off the loan sooner.</p>
+                  </div>
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Reduce payment</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Lower your regular payment and keep the same loan term.</p>
+                  </div>
+                </div>
+              </div>
+              <div style="margin-bottom:28px">
+                <h3 style="font-weight:700;letter-spacing:-0.01em;color:var(--b-text);margin:0 0 12px" class="help-group-title">Projected impact</h3>
+                <p style="font-size:15px;line-height:1.6;color:var(--b-text-2);margin:0 0 14px">Projected Impact updates as you change the settings:</p>
+                <div style="display:flex;flex-direction:column;gap:10px">
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Savings</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Total interest saved over the life of the loan.</p>
+                  </div>
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Interests</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Total interest with and without the extra payments.</p>
+                  </div>
+                </div>
+              </div>
+              <div style="margin-top:4px">
+                <h3 style="font-weight:700;letter-spacing:-0.01em;color:var(--b-text);margin:0 0 12px" class="help-group-title">Tips</h3>
+                <ul style="padding-left:20px;margin:0;list-style-type:disc;color:var(--b-text-2)">
+                  <li style="font-size:14px;line-height:1.6;margin-bottom:6px">Earlier prepayments save more interest — the sooner principal is reduced, the less interest accrues.</li>
+                  <li style="font-size:14px;line-height:1.6;margin-bottom:6px">Use Until Payoff with a monthly repeat to model a consistent extra payment strategy.</li>
+                  <li style="font-size:14px;line-height:1.6;margin-bottom:6px">Try Reduce Term vs Reduce Payment to compare strategies with the same extra amount.</li>
+                  <li style="font-size:14px;line-height:1.6;margin-bottom:6px">Tap the share icon at the top to save or send your prepayment scenario.</li>
+                </ul>
+              </div>
+            </div>
+
+        </details>
+      </div>
+      <div class="reveal" style="transition-delay:0.2s">
+        <details class="help-topic">
+          <summary class="help-topic-summary"><span style="font-weight:700;letter-spacing:-0.01em;color:var(--b-text)" class="help-topic-title">Expenses</span><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></summary>
+
+            <div class="help-topic-content">
+              <p style="font-size:15px;line-height:1.6;color:var(--b-text-2);margin:0 0 24px">Open Expenses under Financials to see how property costs change your monthly total.</p>
+              <div style="margin-bottom:28px">
+                <h3 style="font-weight:700;letter-spacing:-0.01em;color:var(--b-text);margin:0 0 12px" class="help-group-title">Available frequencies</h3>
+                <div style="display:flex;flex-direction:column;gap:10px">
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">One-time</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">One-time costs such as closing or moving.</p>
+                  </div>
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Monthly</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Monthly costs such as maintenance or HOA fees.</p>
+                  </div>
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Semester</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Costs due twice a year.</p>
+                  </div>
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Annual</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Annual costs such as insurance renewals.</p>
+                  </div>
+                </div>
+              </div>
+              <div style="margin-top:4px">
+                <h3 style="font-weight:700;letter-spacing:-0.01em;color:var(--b-text);margin:0 0 12px" class="help-group-title">Tips</h3>
+                <ul style="padding-left:20px;margin:0;list-style-type:disc;color:var(--b-text-2)">
+                  <li style="font-size:14px;line-height:1.6;margin-bottom:6px">Expenses are automatically grouped by frequency for easy review.</li>
+                  <li style="font-size:14px;line-height:1.6;margin-bottom:6px">Monthly, semester, and annual expenses are normalized to a monthly equivalent in the total cost summary.</li>
+                  <li style="font-size:14px;line-height:1.6;margin-bottom:6px">When you have 12 or more expenses, a search bar appears to filter them quickly.</li>
+                </ul>
+              </div>
+            </div>
+
+        </details>
+      </div>
+      <div class="reveal" style="transition-delay:0.25s">
+        <details class="help-topic">
+          <summary class="help-topic-summary"><span style="font-weight:700;letter-spacing:-0.01em;color:var(--b-text)" class="help-topic-title">Files</span><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></summary>
+
+            <div class="help-topic-content">
+              <p style="font-size:15px;line-height:1.6;color:var(--b-text-2);margin:0 0 24px">Open, compare, and organize saved mortgage calculations in Files.</p>
+              <div style="margin-bottom:28px">
+                <h3 style="font-weight:700;letter-spacing:-0.01em;color:var(--b-text);margin:0 0 12px" class="help-group-title">View &amp; organize</h3>
+                <div style="display:flex;flex-direction:column;gap:10px">
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Tap to open</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Tap any calculation to open its results.</p>
+                  </div>
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Row details</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Each row shows the name, monthly payment, next payment date, and a principal progress bar.</p>
+                  </div>
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">iCloud sync</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Calculations are automatically synced via iCloud across your devices.</p>
+                  </div>
+                </div>
+              </div>
+              <div style="margin-bottom:28px">
+                <h3 style="font-weight:700;letter-spacing:-0.01em;color:var(--b-text);margin:0 0 12px" class="help-group-title">Swipe actions</h3>
+                <p style="font-size:15px;line-height:1.6;color:var(--b-text-2);margin:0 0 14px">Swipe left on a calculation to reveal quick actions.</p>
+                <div style="display:flex;flex-direction:column;gap:10px">
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Duplicate</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Copy the calculation with the same inputs.</p>
+                  </div>
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">More</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Rename or delete the calculation.</p>
+                  </div>
+                </div>
+              </div>
+              <div style="margin-bottom:28px">
+                <h3 style="font-weight:700;letter-spacing:-0.01em;color:var(--b-text);margin:0 0 12px" class="help-group-title">Selection mode</h3>
+                <p style="font-size:15px;line-height:1.6;color:var(--b-text-2);margin:0 0 14px">Tap "Select" to choose multiple calculations.</p>
+                <div style="display:flex;flex-direction:column;gap:10px">
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Compare</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Select two or three calculations and tap "Compare" to see their key figures side by side.</p>
+                  </div>
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Bulk delete</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Select at least two calculations and tap the trash icon to delete them.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+        </details>
+      </div>
+      <div class="reveal">
+        <div style="display:flex;align-items:center;gap:16px" class="help-divider">
+          <div style="flex:1;height:1px;background:var(--b-border)"></div>
+          <div style="padding:6px 18px;border-radius:100px;background:var(--b-bg-elevated);box-shadow:var(--emboss-soft);border:1px solid var(--b-border);font-size:13px;font-weight:700;letter-spacing:0.02em;color:#00A6A1;white-space:nowrap">Bricks Scan</div>
+          <div style="flex:1;height:1px;background:var(--b-border)"></div>
+        </div>
+      </div>
+      <div class="reveal" style="transition-delay:0.05s">
+        <details class="help-topic">
+          <summary class="help-topic-summary"><span style="font-weight:700;letter-spacing:-0.01em;color:var(--b-text)" class="help-topic-title">Scan</span><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></summary>
+
+            <div class="help-topic-content">
+              <p style="font-size:15px;line-height:1.6;color:var(--b-text-2);margin:0 0 24px">Use your camera to capture documents. Bricks Scan makes their text searchable on your device.</p>
+              <div style="margin-bottom:28px">
+                <h3 style="font-weight:700;letter-spacing:-0.01em;color:var(--b-text);margin:0 0 12px" class="help-group-title">Capture methods</h3>
+                <div style="display:flex;flex-direction:column;gap:10px">
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Camera</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Tap "Scan" to capture one or more pages. Bricks Scan detects edges and corrects perspective.</p>
+                  </div>
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Import from Photos</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Import one or more photos and process them like camera scans.</p>
+                  </div>
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Import PDF</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Import PDFs from Files or iCloud Drive. Each PDF keeps its pages together.</p>
+                  </div>
+                </div>
+              </div>
+              <div style="margin-bottom:28px">
+                <h3 style="font-weight:700;letter-spacing:-0.01em;color:var(--b-text);margin:0 0 12px" class="help-group-title">Automatic processing</h3>
+                <div style="display:flex;flex-direction:column;gap:10px">
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Image enhancement</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Brightness and contrast adjustment, and auto-crop (configurable in Settings → Quality).</p>
+                  </div>
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">OCR</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">On-device text extraction using Apple’s Vision framework.</p>
+                  </div>
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Auto-organization</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Suggest or assign folders and tags based on content. Set this in Settings → Preferences.</p>
+                  </div>
+                </div>
+              </div>
+              <div style="margin-top:4px">
+                <h3 style="font-weight:700;letter-spacing:-0.01em;color:var(--b-text);margin:0 0 12px" class="help-group-title">Tips</h3>
+                <ul style="padding-left:20px;margin:0;list-style-type:disc;color:var(--b-text-2)">
+                  <li style="font-size:14px;line-height:1.6;margin-bottom:6px">Scan in a well-lit environment for best OCR results.</li>
+                  <li style="font-size:14px;line-height:1.6;margin-bottom:6px">You can add more pages to an existing document from its detail view.</li>
+                </ul>
+              </div>
+            </div>
+
+        </details>
+      </div>
+      <div class="reveal" style="transition-delay:0.1s">
+        <details class="help-topic">
+          <summary class="help-topic-summary"><span style="font-weight:700;letter-spacing:-0.01em;color:var(--b-text)" class="help-topic-title">Documents</span><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></summary>
+
+            <div class="help-topic-content">
+              <p style="font-size:15px;line-height:1.6;color:var(--b-text-2);margin:0 0 24px">Open a document to manage its pages, recognized text, metadata, and notes.</p>
+              <div style="margin-bottom:28px">
+                <h3 style="font-weight:700;letter-spacing:-0.01em;color:var(--b-text);margin:0 0 12px" class="help-group-title">OCR text &amp; intelligence</h3>
+                <div style="display:flex;flex-direction:column;gap:10px">
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Extracted text</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">See recognized text by page and highlight matches with a document search.</p>
+                  </div>
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Automatic title and summary</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">With Apple Intelligence, Bricks Scan generates a title and summary you can edit.</p>
+                  </div>
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Extracted metadata</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Review and edit extracted fields such as amount, vendor, date, and address in the metadata panel.</p>
+                  </div>
+                </div>
+              </div>
+              <div style="margin-bottom:28px">
+                <h3 style="font-weight:700;letter-spacing:-0.01em;color:var(--b-text);margin:0 0 12px" class="help-group-title">Page management</h3>
+                <div style="display:flex;flex-direction:column;gap:10px">
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Reorder and delete</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Use the Page Organizer to reorder or delete pages.</p>
+                  </div>
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Rotate and crop</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Edits keep the original image and can be reverted.</p>
+                  </div>
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Notes</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Add searchable notes to a page or the full document.</p>
+                  </div>
+                </div>
+              </div>
+              <div style="margin-bottom:28px">
+                <h3 style="font-weight:700;letter-spacing:-0.01em;color:var(--b-text);margin:0 0 12px" class="help-group-title">Smart lists &amp; search</h3>
+                <div style="display:flex;flex-direction:column;gap:10px">
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">All Documents</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">All saved documents, regardless of folder.</p>
+                  </div>
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Past Week</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Documents created or modified in the last 7 days.</p>
+                  </div>
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Trash</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Deleted documents stay here for 30 days before permanent removal.</p>
+                  </div>
+                </div>
+              </div>
+              <div style="margin-top:4px">
+                <h3 style="font-weight:700;letter-spacing:-0.01em;color:var(--b-text);margin:0 0 12px" class="help-group-title">Tips</h3>
+                <ul style="padding-left:20px;margin:0;list-style-type:disc;color:var(--b-text-2)">
+                  <li style="font-size:14px;line-height:1.6;margin-bottom:6px">Search finds matches across the title, OCR text, notes, tags, and metadata. It also works from system Spotlight.</li>
+                  <li style="font-size:14px;line-height:1.6;margin-bottom:6px">Pin your most important documents by tapping "Pin" to keep them at the top of the list.</li>
+                  <li style="font-size:14px;line-height:1.6;margin-bottom:6px">The free tier supports up to 12 documents. Premium unlocks unlimited storage.</li>
+                </ul>
+              </div>
+            </div>
+
+        </details>
+      </div>
+      <div class="reveal" style="transition-delay:0.15000000000000002s">
+        <details class="help-topic">
+          <summary class="help-topic-summary"><span style="font-weight:700;letter-spacing:-0.01em;color:var(--b-text)" class="help-topic-title">Organize</span><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></summary>
+
+            <div class="help-topic-content">
+              <p style="font-size:15px;line-height:1.6;color:var(--b-text-2);margin:0 0 24px">Assign folders and tags yourself or let Bricks Scan assign them based on content.</p>
+              <div style="margin-bottom:28px">
+                <h3 style="font-weight:700;letter-spacing:-0.01em;color:var(--b-text);margin:0 0 12px" class="help-group-title">Folders</h3>
+                <div style="display:flex;flex-direction:column;gap:10px">
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Custom folders</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Create custom folders in Organization. Each document can belong to multiple folders.</p>
+                  </div>
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Limits</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Free includes up to 20 folders. Premium removes the limit.</p>
+                  </div>
+                </div>
+              </div>
+              <div style="margin-bottom:28px">
+                <h3 style="font-weight:700;letter-spacing:-0.01em;color:var(--b-text);margin:0 0 12px" class="help-group-title">Tags</h3>
+                <div style="display:flex;flex-direction:column;gap:10px">
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Default tags</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Invoice, Receipt, Contract, ID &amp; Passport, Medical, Others. Create custom tags with your own name, color, and icon.</p>
+                  </div>
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Limits</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Free includes up to 12 tags. Premium removes the limit.</p>
+                  </div>
+                </div>
+              </div>
+              <div style="margin-bottom:28px">
+                <h3 style="font-weight:700;letter-spacing:-0.01em;color:var(--b-text);margin:0 0 12px" class="help-group-title">Auto-organization</h3>
+                <p style="font-size:15px;line-height:1.6;color:var(--b-text-2);margin:0 0 14px">Configure the behavior in Settings → Preferences:</p>
+                <div style="display:flex;flex-direction:column;gap:10px">
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Off</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Skip automatic suggestions and assignments.</p>
+                  </div>
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Suggest only</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Shows suggestions you can accept or dismiss.</p>
+                  </div>
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Auto</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Assign folders and tags without confirmation. Adjust accuracy with "Strictness."</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+        </details>
+      </div>
+      <div class="reveal" style="transition-delay:0.2s">
+        <details class="help-topic">
+          <summary class="help-topic-summary"><span style="font-weight:700;letter-spacing:-0.01em;color:var(--b-text)" class="help-topic-title">Annotate &amp; sign</span><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></summary>
+
+            <div class="help-topic-content">
+              <div style="margin-bottom:28px">
+                <h3 style="font-weight:700;letter-spacing:-0.01em;color:var(--b-text);margin:0 0 12px" class="help-group-title">Markup</h3>
+                <div style="display:flex;flex-direction:column;gap:10px">
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Drawing tools</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Tap "Markup" to annotate a page with PencilKit. Use Apple Pencil on iPad or your finger on iPhone or iPad.</p>
+                  </div>
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Non-destructive</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Annotations keep the original page intact. Choose whether to include them when exporting.</p>
+                  </div>
+                </div>
+              </div>
+              <div style="margin-bottom:28px">
+                <h3 style="font-weight:700;letter-spacing:-0.01em;color:var(--b-text);margin:0 0 12px" class="help-group-title">Signatures</h3>
+                <div style="display:flex;flex-direction:column;gap:10px">
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Saved signatures</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Save a signature once and apply it to any page. The original page stays intact.</p>
+                  </div>
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Limits</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Free includes up to two saved signatures. Premium removes the limit.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+        </details>
+      </div>
+      <div class="reveal" style="transition-delay:0.25s">
+        <details class="help-topic">
+          <summary class="help-topic-summary"><span style="font-weight:700;letter-spacing:-0.01em;color:var(--b-text)" class="help-topic-title">Export &amp; share</span><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></summary>
+
+            <div class="help-topic-content">
+              <p style="font-size:15px;line-height:1.6;color:var(--b-text-2);margin:0 0 24px">Tap "Export" in the document detail view, then choose a format and sharing options.</p>
+              <div style="margin-bottom:28px">
+                <h3 style="font-weight:700;letter-spacing:-0.01em;color:var(--b-text);margin:0 0 12px" class="help-group-title">Formats</h3>
+                <div style="display:flex;flex-direction:column;gap:10px">
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">PDF</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">"Embed OCR in PDF" makes text searchable. "Protect with password" encrypts the PDF.</p>
+                  </div>
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">JPEG, Text &amp; HTML</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Export pages as JPEG, recognized text as .txt, or the full document as HTML with images. Set quality in Settings → Quality.</p>
+                  </div>
+                </div>
+              </div>
+              <div style="margin-bottom:28px">
+                <h3 style="font-weight:700;letter-spacing:-0.01em;color:var(--b-text);margin:0 0 12px" class="help-group-title">Export options</h3>
+                <div style="display:flex;flex-direction:column;gap:10px">
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Include markup</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Choose whether to include PencilKit annotations.</p>
+                  </div>
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Include signatures</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Choose whether to include signatures.</p>
+                  </div>
+                  <div style="background:var(--b-bg);box-shadow:var(--emboss-recessed)" class="help-step">
+                    <div style="font-size:15px;font-weight:600;color:var(--b-text);margin-bottom:4px">Scope</div>
+                    <p style="font-size:14px;line-height:1.55;color:var(--b-text-2);margin:0">Export one page or the full document.</p>
+                  </div>
+                </div>
+              </div>
+              <div style="margin-top:4px">
+                <h3 style="font-weight:700;letter-spacing:-0.01em;color:var(--b-text);margin:0 0 12px" class="help-group-title">Tips</h3>
+                <ul style="padding-left:20px;margin:0;list-style-type:disc;color:var(--b-text-2)">
+                  <li style="font-size:14px;line-height:1.6;margin-bottom:6px">After generating the file, the native share sheet lets you send it via AirDrop, Mail, Messages, save to iCloud Drive, or open in any compatible app.</li>
+                  <li style="font-size:14px;line-height:1.6;margin-bottom:6px">Text export is useful for copying content from physical documents directly to other applications.</li>
+                </ul>
+              </div>
+            </div>
+
+        </details>
+      </div>
+    </section>
+    <section id="download" style="max-width:1200px;margin:0 auto" class="editorial-download-section">
+      <div class="reveal editorial-download-panel" style="background:var(--b-text);text-align:center;position:relative;overflow:hidden;box-shadow:0 20px 60px rgba(11,15,20,0.25)">
+        <div style="position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at 20% 10%, rgba(0,166,161,0.1), transparent 55%), radial-gradient(circle at 80% 90%, rgba(255,149,0,0.08), transparent 55%)"></div>
+        <h2 style="font-weight:900;letter-spacing:-0.035em;line-height:1.02;margin:0 0 20px;color:var(--b-bg);position:relative" class="editorial-download-title">Three tools.<br><span style="opacity:0.55">One quiet suite.</span></h2>
+        <p style="color:var(--b-bg);opacity:0.7;line-height:1.6;margin:0 auto 40px;max-width:520px;position:relative" class="editorial-description">Free to try. No account needed.</p>
+        <div style="position:relative;display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+          <a href="https://apps.apple.com/us/app/bricks-calc-loan-calculator/id6754506837" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:10px;background:var(--b-bg);color:var(--b-text);text-decoration:none;border:none;border-radius:100px;font-size:15px;font-weight:600;font-family:inherit;letter-spacing:-0.01em;box-shadow:0 12px 28px rgba(0,0,0,0.25);transition:background 0.25s ease, color 0.25s ease, transform 0.15s ease;transform:translateY(0)" class="editorial-download-link editorial-float-link"><div style="width:8px;height:8px;border-radius:4px;background:#007AFF;flex-shrink:0;transition:background 0.25s ease"></div>Bricks Calc</a>
+          <a href="https://apps.apple.com/us/app/bricks-scan-scan-to-pdf/id6758148083" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:10px;background:var(--b-bg);color:var(--b-text);text-decoration:none;border:none;border-radius:100px;font-size:15px;font-weight:600;font-family:inherit;letter-spacing:-0.01em;box-shadow:0 12px 28px rgba(0,0,0,0.25);transition:background 0.25s ease, color 0.25s ease, transform 0.15s ease;transform:translateY(0)" class="editorial-download-link editorial-float-link"><div style="width:8px;height:8px;border-radius:4px;background:#00A6A1;flex-shrink:0;transition:background 0.25s ease"></div>Bricks Scan</a>
+          <a href="leads.html" style="display:inline-flex;align-items:center;gap:10px;background:var(--b-bg);color:var(--b-text);text-decoration:none;border:none;border-radius:100px;font-size:15px;font-weight:600;font-family:inherit;letter-spacing:-0.01em;box-shadow:0 12px 28px rgba(0,0,0,0.25);transition:background 0.25s ease, color 0.25s ease, transform 0.15s ease;transform:translateY(0)" class="editorial-download-link editorial-float-link"><div style="width:8px;height:8px;border-radius:4px;background:#FF9500;flex-shrink:0;transition:background 0.25s ease"></div>Bricks Leads</a>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>

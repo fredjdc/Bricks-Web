@@ -1,172 +1,557 @@
 {
-  "compiled/refinance.js": {
-    "mtime": 1784048455.1779375,
-    "ast_hash": "16f2c8cfcd2a35d7e21087f7d785ca63",
-    "semantic_hash": ""
-  },
-  "compiled/refinanciamiento.js": {
-    "mtime": 1784048455.1782324,
-    "ast_hash": "5eeddb55e6af39e50e41bdfe21f2ba58",
-    "semantic_hash": ""
-  },
-  "formatFileSize.test.js": {
-    "mtime": 1774072261.4466019,
-    "ast_hash": "b6689a3b221f6d9b2ae077c91b6f7c79",
-    "semantic_hash": ""
-  },
-  "generate_scan.py": {
-    "mtime": 1776727457.569865,
-    "ast_hash": "2d20b8834fb65f6b877f0291cf8e3f85",
-    "semantic_hash": ""
-  },
-  "hero-background.js": {
-    "mtime": 1766068933.4745564,
-    "ast_hash": "8fa6bbc3148e9dd376eff208587bec9d",
-    "semantic_hash": ""
-  },
-  "living-page.jsx": {
-    "mtime": 1783996558.032124,
-    "ast_hash": "3d4bed8b40ce3021bec1b1afb47f17bb",
-    "semantic_hash": ""
-  },
   "package.json": {
-    "mtime": 1783996558.032768,
-    "ast_hash": "e46342366ebe2831ecb77b00160e7138",
-    "semantic_hash": ""
-  },
-  "replace_styles.py": {
-    "mtime": 1776549661.6624813,
-    "ast_hash": "5efff0e849c5a0b00877800f56d87b55",
+    "mtime": 1795277226.6306484,
+    "ast_hash": "97f989b1a419714e8f15dd53e9885200",
     "semantic_hash": ""
   },
   "scripts.js": {
-    "mtime": 1775826595.30938,
-    "ast_hash": "d3c9d41cfac1cc1925805b868db1636b",
-    "semantic_hash": ""
-  },
-  "scripts/precompile-jsx.mjs": {
-    "mtime": 1783996558.036387,
-    "ast_hash": "cd0a7a3727ae740d6e0372d42a5001ee",
-    "semantic_hash": ""
-  },
-  "shared.jsx": {
-    "mtime": 1783996558.0369458,
-    "ast_hash": "f81cc4f7b827936595f413412a38d591",
-    "semantic_hash": ""
-  },
-  "shared_components.jsx": {
-    "mtime": 1783996558.0375545,
-    "ast_hash": "7c7d2609590f9142c13aff745ab3d192",
+    "mtime": 1795280657.6606736,
+    "ast_hash": "296ea48ea7e218c4df9988b876f3ee2e",
     "semantic_hash": ""
   },
   ".github/workflows/static.yml": {
-    "mtime": 1762614676.6439323,
-    "ast_hash": "6dece455dc91e6f867499fabc7ac5be9",
+    "mtime": 1795280731.9562266,
+    "ast_hash": "7e339b20658fc0e629715a871892b2bc",
     "semantic_hash": ""
   },
   "about.html": {
-    "mtime": 1783996557.6403422,
-    "ast_hash": "84f0117e1d74312f159fc4d7438fbf88",
-    "semantic_hash": ""
-  },
-  "calc.html": {
-    "mtime": 1783996557.7407458,
-    "ast_hash": "6ef484cf0e009930faf721c2cd585b09",
-    "semantic_hash": ""
-  },
-  "calculadora-hipotecaria.html": {
-    "mtime": 1783996557.7409194,
-    "ast_hash": "a6c6967a555a8cd14639b37fc96f0fe8",
+    "mtime": 1795454523.5332706,
+    "ast_hash": "5b922c3f18e3925d89aa21c9efd3cde0",
     "semantic_hash": ""
   },
   "help.html": {
-    "mtime": 1783996557.8050485,
-    "ast_hash": "09f3a0d788f15ed01f8737ac8f4632a4",
-    "semantic_hash": ""
-  },
-  "homebuyers.html": {
-    "mtime": 1783996557.8052077,
-    "ast_hash": "e2d21e333a8424e38470cda0edcc3220",
+    "mtime": 1795454610.4695947,
+    "ast_hash": "bb7b56395f9faca1bdf991b8924333fc",
     "semantic_hash": ""
   },
   "index.html": {
-    "mtime": 1783996558.030835,
-    "ast_hash": "5a152ba60483c152fde2df1113c672f1",
-    "semantic_hash": ""
-  },
-  "leads.html": {
-    "mtime": 1783996558.0313432,
-    "ast_hash": "0af4dfecfd40a1f573a61e3c5667bfee",
-    "semantic_hash": ""
-  },
-  "living.html": {
-    "mtime": 1783996558.0324383,
-    "ast_hash": "9db358dff419dd05e03e195465e33152",
+    "mtime": 1795454709.8004942,
+    "ast_hash": "22b0c3c4b05318aa2617c500b0afab6c",
     "semantic_hash": ""
   },
   "privacy.html": {
-    "mtime": 1783996558.033487,
-    "ast_hash": "f28b94790f6ef049f64d0615730aa940",
+    "mtime": 1795454523.533995,
+    "ast_hash": "90ea7f371164fc42529d0f18d865bae3",
     "semantic_hash": ""
   },
   "purchase-guide-01.html": {
-    "mtime": 1783996558.0340111,
-    "ast_hash": "8918be68c6e3af85a23b7b7191e03e66",
-    "semantic_hash": ""
-  },
-  "refinance.html": {
-    "mtime": 1783996558.0347219,
-    "ast_hash": "b571e07d00c03f678ca8bf55627c2f58",
-    "semantic_hash": ""
-  },
-  "refinanciamiento.html": {
-    "mtime": 1783996558.0352845,
-    "ast_hash": "dbfaf30fcb1edadf41acbd2e9dcd461f",
-    "semantic_hash": ""
-  },
-  "scan.html": {
-    "mtime": 1783996558.0360568,
-    "ast_hash": "e201d6c48059eb10fa536545a040b8da",
+    "mtime": 1795454523.5311084,
+    "ast_hash": "bdad990d731ce38eac8e8235a2e37491",
     "semantic_hash": ""
   },
   "support.html": {
-    "mtime": 1784049880.561703,
-    "ast_hash": "b38c540f0eb49a812f0b0525f35fffc8",
+    "mtime": 1795454523.5342445,
+    "ast_hash": "d23c66fc0dab89dcb7ec69b4610d0127",
     "semantic_hash": ""
   },
   "survey.html": {
-    "mtime": 1783996558.1970181,
-    "ast_hash": "fdb362f7d903e69b1a4953eacceb28a0",
+    "mtime": 1795454523.5309937,
+    "ast_hash": "24393e3a99840b2bfcba3a7f84da68f8",
     "semantic_hash": ""
   },
   "terms.html": {
-    "mtime": 1783996558.197249,
-    "ast_hash": "b78e9c14e190df0aaca5393752c9509b",
+    "mtime": 1795454523.5345056,
+    "ast_hash": "25e55ce8ee7c63996b9256cafc85777c",
     "semantic_hash": ""
   },
   "thank-you-feedback.html": {
-    "mtime": 1783996558.1975164,
-    "ast_hash": "eac107a9941c98d133b556e5611c48d1",
+    "mtime": 1795454523.5351002,
+    "ast_hash": "dc5c710dd74ac44a5593b9943fdfd904",
     "semantic_hash": ""
   },
   "thank-you.html": {
-    "mtime": 1783996558.197679,
-    "ast_hash": "26403c181b7f34fea8fb48c886e6323e",
+    "mtime": 1795454523.5348034,
+    "ast_hash": "d49aa0cddd52b5fdd3d34b8944fb0067",
     "semantic_hash": ""
   },
-  "app-preview-editor/script.js": {
-    "mtime": 1784051264.4770617,
-    "ast_hash": "d1e81eee1734d472c3a81996dc511c9c",
+  "appcut/script.js": {
+    "mtime": 1796071709.771577,
+    "ast_hash": "0a67b5f19f37abdb455f07b417678bb8",
     "semantic_hash": ""
   },
-  "app-preview-editor/workflow-video.test.mjs": {
-    "mtime": 1784051264.5661933,
-    "ast_hash": "06a456a407eaf1b5ed4c1438da46daa8",
+  "appcut/index.html": {
+    "mtime": 1796224733.7350407,
+    "ast_hash": "e8b4bcf32abe36dfa8a1dd311095903b",
     "semantic_hash": ""
   },
-  "app-preview-editor/index.html": {
-    "mtime": 1784052358.3623552,
-    "ast_hash": "f66f81651f3e98607e49aca29d544a3d",
+  "appcut/download.test.mjs": {
+    "mtime": 1796224699.3495858,
+    "ast_hash": "216e7e9a9e1f692cfb2c0f58f5872609",
+    "semantic_hash": ""
+  },
+  "appcut/guides/build-guides.mjs": {
+    "mtime": 1795454495.5347044,
+    "ast_hash": "5b068f90684219784be943dee662f301",
+    "semantic_hash": ""
+  },
+  "appcut/guides/guide-registry.mjs": {
+    "mtime": 1795454495.5348182,
+    "ast_hash": "5ff2a04850033dac3c33f40977f9572f",
+    "semantic_hash": ""
+  },
+  "appcut/guides/guides.js": {
+    "mtime": 1795280657.660839,
+    "ast_hash": "98d4d920866245df0c130565806e0c49",
+    "semantic_hash": ""
+  },
+  "appcut/guides/guides.test.mjs": {
+    "mtime": 1796071061.423083,
+    "ast_hash": "fa9da7b8aa1901db6b4dfe169ea82f64",
+    "semantic_hash": ""
+  },
+  "appcut/wind-files.js": {
+    "mtime": 1793315617.8571484,
+    "ast_hash": "6645219d71d4d8a27e7db938d32329d8",
+    "semantic_hash": ""
+  },
+  "calc/calc.test.mjs": {
+    "mtime": 1795454511.5138106,
+    "ast_hash": "aca0c999d745e6a65b7a38780f724cec",
+    "semantic_hash": ""
+  },
+  "scripts/analytics.mjs": {
+    "mtime": 1795276452.9676998,
+    "ast_hash": "01cc1fb8d1ae092c95ed88771b6c4bd0",
+    "semantic_hash": ""
+  },
+  "scripts/analytics.test.mjs": {
+    "mtime": 1795276487.7496545,
+    "ast_hash": "f09908cc37ee3c3323a39d910a8698a3",
+    "semantic_hash": ""
+  },
+  "scripts/build-site.mjs": {
+    "mtime": 1796224518.6339765,
+    "ast_hash": "a6c5404dabc2cbd70a6de2947be7d2ce",
+    "semantic_hash": ""
+  },
+  "scripts/content-layouts.mjs": {
+    "mtime": 1795454640.73406,
+    "ast_hash": "2dae88cc80f3bc3d408ed46e5a4ee896",
+    "semantic_hash": ""
+  },
+  "scripts/content.mjs": {
+    "mtime": 1795389008.9193995,
+    "ast_hash": "18c5682bf4c9d7ed17c68b7c0f3ad144",
+    "semantic_hash": ""
+  },
+  "scripts/content.test.mjs": {
+    "mtime": 1795389045.2869828,
+    "ast_hash": "2b5f4c5823dc2330b3e401984539d33d",
+    "semantic_hash": ""
+  },
+  "scripts/layout.mjs": {
+    "mtime": 1796071034.8969097,
+    "ast_hash": "caad570e4700788ac0eaaabbf19f88bd",
+    "semantic_hash": ""
+  },
+  "scripts/layout.test.mjs": {
+    "mtime": 1796224760.585211,
+    "ast_hash": "e77dd3cfe30fcbbc6fd4639ae1a0c296",
+    "semantic_hash": ""
+  },
+  "scripts/local-pages.mjs": {
+    "mtime": 1796071394.6630602,
+    "ast_hash": "e73feb3745d82c6dd54fc1d54add552b",
+    "semantic_hash": ""
+  },
+  "scripts/local-pages.test.mjs": {
+    "mtime": 1796224547.5946639,
+    "ast_hash": "23d2dd7dff4aebcb79b0986afde9c934",
+    "semantic_hash": ""
+  },
+  "scripts/product-paths.mjs": {
+    "mtime": 1796224547.5750794,
+    "ast_hash": "022b050b87ee6b1b411578345324a89a",
+    "semantic_hash": ""
+  },
+  "scripts/product-paths.test.mjs": {
+    "mtime": 1796224518.6498435,
+    "ast_hash": "7f04ecfd7a66d25d2997082cad019f89",
+    "semantic_hash": ""
+  },
+  "scripts/static-forms-layouts.mjs": {
+    "mtime": 1795319427.3395844,
+    "ast_hash": "e798e45d9bec69167b80817ee459f480",
+    "semantic_hash": ""
+  },
+  "scripts/static-layouts.mjs": {
+    "mtime": 1796070822.6551306,
+    "ast_hash": "e3282f4df6ae3478deb9db96af71112c",
+    "semantic_hash": ""
+  },
+  "scripts/validate-site.mjs": {
+    "mtime": 1795388889.4041758,
+    "ast_hash": "5ab8652998ccf1973c8e0284885da6e2",
+    "semantic_hash": ""
+  },
+  "scripts/validate-site.test.mjs": {
+    "mtime": 1795276009.8450828,
+    "ast_hash": "b8c7bccde936bc5b6bd62bab61d920b5",
+    "semantic_hash": ""
+  },
+  "shared-download-cta.test.mjs": {
+    "mtime": 1796071061.4394617,
+    "ast_hash": "f990600e81c8aae14c54919b0d33afbe",
+    "semantic_hash": ""
+  },
+  "tally-embed.js": {
+    "mtime": 1793297145.1294298,
+    "ast_hash": "2dbb785cced9516dd71597c30a17b1e9",
+    "semantic_hash": ""
+  },
+  "about.es.html": {
+    "mtime": 1795454523.5334249,
+    "ast_hash": "4b723143e893c1ace071547da832f8eb",
+    "semantic_hash": ""
+  },
+  "appcut/getvideoeditor.html": {
+    "mtime": 1796224552.7457285,
+    "ast_hash": "d504f048b6d011e8c991b880a0985a26",
+    "semantic_hash": ""
+  },
+  "appcut/guides/app-preview-assets/index.html": {
+    "mtime": 1796071064.8448384,
+    "ast_hash": "79bd0924b44a7dcae556f6961a1e61d9",
+    "semantic_hash": ""
+  },
+  "appcut/guides/effective-app-preview/index.html": {
+    "mtime": 1796071064.844355,
+    "ast_hash": "25d7f91f0dd8902f91c82565de7c0f16",
+    "semantic_hash": ""
+  },
+  "appcut/guides/getting-started/index.html": {
+    "mtime": 1796071064.8450916,
+    "ast_hash": "44b8213e288811fcbdc5585d98087a31",
+    "semantic_hash": ""
+  },
+  "appcut/guides/index.html": {
+    "mtime": 1796071064.8445606,
+    "ast_hash": "ed271c751b588d1ea4ac4a6cd5283725",
+    "semantic_hash": ""
+  },
+  "appcut/guides/video-editing-app-preview/index.html": {
+    "mtime": 1796071064.845289,
+    "ast_hash": "86bf234b063fb5e285e10fcfd1221ff0",
+    "semantic_hash": ""
+  },
+  "appcut/pages/getvideoeditor.html": {
+    "mtime": 1796224499.842616,
+    "ast_hash": "996ec5852732d1f85ef2ddd5efe723d3",
+    "semantic_hash": ""
+  },
+  "appcut/pages/guides/app-preview-assets/index.html": {
+    "mtime": 1796071034.9161353,
+    "ast_hash": "ba29b637d3e28fa407e5202c3cb8ce7c",
+    "semantic_hash": ""
+  },
+  "appcut/pages/guides/effective-app-preview/index.html": {
+    "mtime": 1796071034.9336827,
+    "ast_hash": "5f96ebdf22adbb4b89c425aa4dacda8c",
+    "semantic_hash": ""
+  },
+  "appcut/pages/guides/getting-started/index.html": {
+    "mtime": 1795454571.1971889,
+    "ast_hash": "9134599b285942ecf0e4c90d28990335",
+    "semantic_hash": ""
+  },
+  "appcut/pages/guides/index.html": {
+    "mtime": 1795454495.6082852,
+    "ast_hash": "1736389d8394d3d01cb1d36ced5102fa",
+    "semantic_hash": ""
+  },
+  "appcut/pages/guides/video-editing-app-preview/index.html": {
+    "mtime": 1796071034.9506922,
+    "ast_hash": "5d6aa6426e9dfe8c7b1e6460e2025832",
+    "semantic_hash": ""
+  },
+  "appcut/pages/index.html": {
+    "mtime": 1796224699.3305035,
+    "ast_hash": "74c56abbab31058544abce961e9ed104",
+    "semantic_hash": ""
+  },
+  "asc-gui/index.html": {
+    "mtime": 1795454709.8000224,
+    "ast_hash": "fe177ebee29714819fec6adf1d0452d1",
+    "semantic_hash": ""
+  },
+  "asc-gui/pages/index.html": {
+    "mtime": 1795454709.2765334,
+    "ast_hash": "7b9e1863182bbe8732a43a744cb340f3",
+    "semantic_hash": ""
+  },
+  "calc/app/affordability/index.html": {
+    "mtime": 1795454523.5304804,
+    "ast_hash": "e3ab75466d04ddac6566979252a051eb",
+    "semantic_hash": ""
+  },
+  "calc/app/main/index.html": {
+    "mtime": 1795454523.5305858,
+    "ast_hash": "cf142fd11976a677615fd366f40f550e",
+    "semantic_hash": ""
+  },
+  "calc/app/mortgage/index.html": {
+    "mtime": 1795454523.530692,
+    "ast_hash": "9b3d28894d159cd4984c2c253f000b48",
+    "semantic_hash": ""
+  },
+  "calc/app/refinance/index.html": {
+    "mtime": 1795454523.5307908,
+    "ast_hash": "9a52555b60373cec7bb4e1317835f5ef",
+    "semantic_hash": ""
+  },
+  "calc/app/store/index.html": {
+    "mtime": 1795454523.5308926,
+    "ast_hash": "7fc28b705f408b15fd738218e97cf111",
+    "semantic_hash": ""
+  },
+  "calc/calculadora-hipotecaria.html": {
+    "mtime": 1795454523.5331042,
+    "ast_hash": "8b4121d36856c0db40055c84638c4df4",
+    "semantic_hash": ""
+  },
+  "calc/guides/15-year-vs-30-year-mortgage/index.html": {
+    "mtime": 1795454610.468652,
+    "ast_hash": "e030c5e4d70084ce4acfe439987e7295",
+    "semantic_hash": ""
+  },
+  "calc/guides/amortization-schedule-calculator/index.html": {
+    "mtime": 1795454610.468791,
+    "ast_hash": "b0edd98c03acd5e5db543a9f12f38b92",
+    "semantic_hash": ""
+  },
+  "calc/guides/how-much-house-can-i-afford/index.html": {
+    "mtime": 1795454610.4689121,
+    "ast_hash": "b495676846cf13e8936c9a25eb4e8125",
+    "semantic_hash": ""
+  },
+  "calc/guides/index.html": {
+    "mtime": 1795454610.4682257,
+    "ast_hash": "b5b4cef620733ce234865cf56c307ff8",
+    "semantic_hash": ""
+  },
+  "calc/guides/mortgage-extra-payment-calculator/index.html": {
+    "mtime": 1795454610.4690268,
+    "ast_hash": "59979ab03075c134beaa2db1c55937da",
+    "semantic_hash": ""
+  },
+  "calc/guides/mortgage-payment-calculator-taxes-insurance-pmi/index.html": {
+    "mtime": 1795454610.4691427,
+    "ast_hash": "47fce1c33f059e4987594911d7107623",
+    "semantic_hash": ""
+  },
+  "calc/guides/rental-property-mortgage-calculator/index.html": {
+    "mtime": 1795454610.4692557,
+    "ast_hash": "2afb0e06baa585a6de420ca6d94745e7",
+    "semantic_hash": ""
+  },
+  "calc/guides/should-i-refinance-my-mortgage/index.html": {
+    "mtime": 1795454610.4693882,
+    "ast_hash": "a1be8d18dac0533fbe602514355554dd",
+    "semantic_hash": ""
+  },
+  "calc/homebuyers.html": {
+    "mtime": 1795454523.5324383,
+    "ast_hash": "a5262a7100822162368cc9a689a491ac",
+    "semantic_hash": ""
+  },
+  "calc/index.es.html": {
+    "mtime": 1795454523.5318706,
+    "ast_hash": "3fd1f801602e56fec2db426397a78149",
+    "semantic_hash": ""
+  },
+  "calc/index.html": {
+    "mtime": 1795454709.800716,
+    "ast_hash": "4c8bc3f929194768d16f032d5220f846",
+    "semantic_hash": ""
+  },
+  "calc/legacy.es.html": {
+    "mtime": 1795454523.5322402,
+    "ast_hash": "aad772b199d47dedcebc943e817ae958",
+    "semantic_hash": ""
+  },
+  "calc/legacy.html": {
+    "mtime": 1795454709.8009124,
+    "ast_hash": "9b6b42e4eb81c80108304f383037040d",
+    "semantic_hash": ""
+  },
+  "calc/pages/app/affordability/index.html": {
+    "mtime": 1795454305.883052,
+    "ast_hash": "879824112120daa7c7b64cc9663f1220",
+    "semantic_hash": ""
+  },
+  "calc/pages/app/main/index.html": {
+    "mtime": 1795454305.88316,
+    "ast_hash": "f171db2804562be4d42c580d93f95b75",
+    "semantic_hash": ""
+  },
+  "calc/pages/app/mortgage/index.html": {
+    "mtime": 1795454305.8832548,
+    "ast_hash": "d5e6a2f74d6444cfbe91f5a9384b0266",
+    "semantic_hash": ""
+  },
+  "calc/pages/app/refinance/index.html": {
+    "mtime": 1795454305.882922,
+    "ast_hash": "84d323709ded7762f58783c81328383e",
+    "semantic_hash": ""
+  },
+  "calc/pages/app/store/index.html": {
+    "mtime": 1795454305.8833492,
+    "ast_hash": "0027a36a335d497b64e0990c48a421f3",
+    "semantic_hash": ""
+  },
+  "calc/pages/calculadora-hipotecaria.html": {
+    "mtime": 1795454374.7574198,
+    "ast_hash": "fee3f7b659c231a6b28f6b9eb109cf49",
+    "semantic_hash": ""
+  },
+  "calc/pages/guides/15-year-vs-30-year-mortgage/index.html": {
+    "mtime": 1795454566.2641304,
+    "ast_hash": "ce042a2de59cadbc7c315b00aee67134",
+    "semantic_hash": ""
+  },
+  "calc/pages/guides/amortization-schedule-calculator/index.html": {
+    "mtime": 1795454566.2639003,
+    "ast_hash": "298d72af1965c593beb9596c7497ac5f",
+    "semantic_hash": ""
+  },
+  "calc/pages/guides/how-much-house-can-i-afford/index.html": {
+    "mtime": 1795454566.2636397,
+    "ast_hash": "c7566a6b274835be4301fd5ed13d6419",
+    "semantic_hash": ""
+  },
+  "calc/pages/guides/index.html": {
+    "mtime": 1795454566.263195,
+    "ast_hash": "097cc419910663db9b09bf77a90f3852",
+    "semantic_hash": ""
+  },
+  "calc/pages/guides/mortgage-extra-payment-calculator/index.html": {
+    "mtime": 1795454566.2637777,
+    "ast_hash": "aafdca241f238625058498fc7dd2afc4",
+    "semantic_hash": ""
+  },
+  "calc/pages/guides/mortgage-payment-calculator-taxes-insurance-pmi/index.html": {
+    "mtime": 1795454566.2634888,
+    "ast_hash": "e71e87eb164429b0a8b1faad9ce997d1",
+    "semantic_hash": ""
+  },
+  "calc/pages/guides/rental-property-mortgage-calculator/index.html": {
+    "mtime": 1795454566.2642336,
+    "ast_hash": "2b3c36e091af5255f0017b4eb97e8e57",
+    "semantic_hash": ""
+  },
+  "calc/pages/guides/should-i-refinance-my-mortgage/index.html": {
+    "mtime": 1795454566.264017,
+    "ast_hash": "8b8fed7d3b9c39467d0c5afe94c2fbd5",
+    "semantic_hash": ""
+  },
+  "calc/pages/homebuyers.html": {
+    "mtime": 1795454374.7571547,
+    "ast_hash": "c06ddf9836ec06be7b3a79adfe9087c3",
+    "semantic_hash": ""
+  },
+  "calc/pages/index.html": {
+    "mtime": 1795454374.7568789,
+    "ast_hash": "f47bc0f1d4c8fa9e2d8c240b7d0e8c1e",
+    "semantic_hash": ""
+  },
+  "calc/pages/legacy.html": {
+    "mtime": 1795454374.7570164,
+    "ast_hash": "846049d495769bd45c685894660d7890",
+    "semantic_hash": ""
+  },
+  "calc/pages/refinance.html": {
+    "mtime": 1795454613.9649596,
+    "ast_hash": "a43ad832c1682823290df7507efbdac9",
+    "semantic_hash": ""
+  },
+  "calc/pages/refinanciamiento.html": {
+    "mtime": 1795454613.9647374,
+    "ast_hash": "bcba310d6c97e5c0f5efda468da2fb00",
+    "semantic_hash": ""
+  },
+  "calc/refinance.html": {
+    "mtime": 1795454709.801127,
+    "ast_hash": "141fecf0840d66950bcc660db080120c",
+    "semantic_hash": ""
+  },
+  "calc/refinanciamiento.html": {
+    "mtime": 1795454734.207635,
+    "ast_hash": "b50543a2ef872c4981a1b63d210f074e",
+    "semantic_hash": ""
+  },
+  "help.es.html": {
+    "mtime": 1795454523.5338838,
+    "ast_hash": "4296dff0db422e6bfec89f5bfa7dc2a3",
+    "semantic_hash": ""
+  },
+  "index.es.html": {
+    "mtime": 1795454523.5314758,
+    "ast_hash": "ae417fa887a6265db2612af63e6f9400",
+    "semantic_hash": ""
+  },
+  "leads/index.es.html": {
+    "mtime": 1795454709.8021164,
+    "ast_hash": "d83f160530e98579c637089691c62883",
+    "semantic_hash": ""
+  },
+  "leads/index.html": {
+    "mtime": 1795454709.8019521,
+    "ast_hash": "f6fdb38346fe119e0ec793062ca54292",
+    "semantic_hash": ""
+  },
+  "leads/pages/index.html": {
+    "mtime": 1795454575.1389568,
+    "ast_hash": "4682c40b390f25ce6bce548dd13d78b8",
+    "semantic_hash": ""
+  },
+  "living/index.html": {
+    "mtime": 1795454709.8022876,
+    "ast_hash": "2e352d557a80d94767b2a536924c7bc7",
+    "semantic_hash": ""
+  },
+  "living/pages/index.html": {
+    "mtime": 1795454575.1397703,
+    "ast_hash": "f242c11774a0b229af4a70c1d8b30880",
+    "semantic_hash": ""
+  },
+  "privacy.es.html": {
+    "mtime": 1795454523.5341191,
+    "ast_hash": "e59d2bbf32ebd3f4c11a3de2f3dd8798",
+    "semantic_hash": ""
+  },
+  "scan/index.es.html": {
+    "mtime": 1795454709.8017802,
+    "ast_hash": "ed811b53a5fa0526404d65822c1f6a4b",
+    "semantic_hash": ""
+  },
+  "scan/index.html": {
+    "mtime": 1795454709.8015783,
+    "ast_hash": "fb72d6accb59b9905e76b2efd8d6d2b5",
+    "semantic_hash": ""
+  },
+  "scan/pages/index.html": {
+    "mtime": 1795454478.2574444,
+    "ast_hash": "4a757f1b41a9beb12c938500fd9b5d58",
+    "semantic_hash": ""
+  },
+  "support.es.html": {
+    "mtime": 1795454523.5343707,
+    "ast_hash": "8a33704810efb4b63ebf9740784ec979",
+    "semantic_hash": ""
+  },
+  "terms.es.html": {
+    "mtime": 1795454523.5346575,
+    "ast_hash": "86eabb5c4aee0ebcdfeca4234eb45f3c",
+    "semantic_hash": ""
+  },
+  "thank-you-feedback.es.html": {
+    "mtime": 1795454523.5352037,
+    "ast_hash": "1fc2c07b8a4bb7570011f8cd8741f525",
+    "semantic_hash": ""
+  },
+  "thank-you.es.html": {
+    "mtime": 1795454523.5349607,
+    "ast_hash": "1550e5ac3785d07404ba6c01d8eafdc0",
     "semantic_hash": ""
   }
 }

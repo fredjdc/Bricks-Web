@@ -1,0 +1,6 @@
+const brand = { name: "Bricks Apps", home: "/", logo: true };
+
+export const staticFormsLayouts = {
+  "survey.html": { brand, localized: true },
+  "purchase-guide-01.html": { brand, localized: true },
+};
