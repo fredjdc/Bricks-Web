@@ -27,7 +27,6 @@
   <link rel="apple-touch-icon" href="AppIcon.png">
   <link rel="stylesheet" href="../assets/site/marketing.css">
   <link rel="stylesheet" href="styles.css?v=20261117-launch-polish-1">
-  <link rel="stylesheet" href="../tally-embed.css?v=20261029-1">
   <link rel="stylesheet" href="wind-files.css?v=20261029-varied-sizes-1">
   <style>
     .hero h1 { width: 100%; max-width: none; white-space: normal; font-size: clamp(2rem, 7.2vw, 5.8rem); text-wrap: balance; }
@@ -60,11 +59,10 @@
         <p class="hero-lede hero-intro-secondary" data-hero-entrance style="--hero-delay: 860ms">A Mac video editor for your App Store product page, search results, and in-app events.</p>
         <div class="hero-intro-detail">
           <div class="hero-actions" id="hero-email" tabindex="-1">
-            <div id="appcut-launch-signup" class="hero-signup tally-embed" tabindex="-1" data-tally-form="VpJg2g" data-loading="Loading signup form…" data-slow="The form is taking longer to load.">
-              <p class="tally-status" role="status" hidden>Loading signup form…</p>
-              <iframe data-embed-url="https://tally.so/embed/VpJg2g?alignLeft=1&amp;hideTitle=1&amp;transparentBackground=1&amp;dynamicHeight=1" loading="lazy" width="100%" height="240" title="AppCut launch notification signup"></iframe>
-              <button class="tally-retry" type="button" hidden>Retry</button>
-            </div>
+            <a class="button download-button" href="https://testflight.apple.com/join/UgyQd6ES" aria-label="Download AppCut via TestFlight" data-hero-entrance style="--hero-delay: 1060ms">
+              <img src="../images/apple-icon-white.svg" width="20" height="20" alt="">
+              <span>Download</span>
+            </a>
           </div>
         </div>
       </div>
@@ -472,7 +470,10 @@
         <h2 id="final-title">Make your app stand out.</h2>
         <p>Turn your latest screen recording into an App Store video.</p>
         <div class="bricks-cta-actions">
-          <a class="bricks-cta-button" href="#appcut-launch-signup">Get notified</a>
+          <a class="bricks-cta-button download-button" href="https://testflight.apple.com/join/UgyQd6ES" aria-label="Download AppCut via TestFlight">
+            <img src="../images/apple-icon-black.svg" width="18" height="18" alt="">
+            <span>Download</span>
+          </a>
         </div>
         <div class="cta-preview-mask" aria-hidden="true">
           <div class="hero-results cta-preview-layout">
@@ -510,6 +511,5 @@
 
   <script src="script.js" defer></script>
   <script src="wind-files.js?v=20261029-double-wind-1" defer></script>
-  <script src="../tally-embed.js?v=20261029-1" defer></script>
 </body>
 </html>

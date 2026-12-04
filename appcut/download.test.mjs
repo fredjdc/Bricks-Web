@@ -30,22 +30,16 @@ assert.doesNotMatch(html, /introductory (?:subscription )?pricing|limited time|p
 assert.doesNotMatch(html, /Early subscribers keep their lower renewal price|Planned regular price:/);
 assert.doesNotMatch(html, /<del>|50%|30.days|offer ends|resubscribe|plan.switch|first.billing.period/i);
 
-assert.equal((html.match(/>Get notified<\//g) ?? []).length, 2);
-assert.equal((html.match(/href="#appcut-launch-signup"/g) ?? []).length, 2);
-assert.equal((html.match(/data-tally-form=/g) ?? []).length, 1);
-assert.match(hero, /<div id="appcut-launch-signup" class="hero-signup tally-embed" tabindex="-1" data-tally-form="VpJg2g"/);
-assert.doesNotMatch(hero, /<details\b|>Get notified</);
-assert.doesNotMatch(html, /testflight\.apple\.com|aria-label="Download for Mac"/);
-
+assert.match(hero, /class="button download-button"/);
+assert.doesNotMatch(hero, /<details\b/);
+const testFlight = "https://testflight.apple.com/join/UgyQd6ES";
 const localPage = renderLocalPage(html, "appcut/index.html", new Set(["appcut/index.html"]));
 for (const page of [html, localPage]) {
-  assert.match(page, /<iframe data-embed-url="https:\/\/tally\.so\/embed\/VpJg2g\?[^"<>]+"[^>]*title="AppCut launch notification signup"/);
-  assert.match(page, /\.\.\/tally-embed\.js\?v=/);
-  assert.match(page, /class="tally-status" role="status"/);
-  assert.match(page, /class="tally-retry" type="button"/);
-  assert.doesNotMatch(page, /href="https:\/\/tally\.so\/|class="tally-fallback"/);
+  const links = [...page.matchAll(/<a\b([^>]*\bclass="[^"]*\bdownload-button\b[^"]*"[^>]*)>([\s\S]*?)<\/a>/g)];
+  assert.deepEqual(links.map(([, attributes]) => attributes.match(/\bhref="([^"]+)"/)[1]), Array(3).fill(testFlight));
+  for (const [, , content] of links) assert.equal(content.replace(/<[^>]*>/g, "").trim(), "Download");
+  assert.doesNotMatch(page, /Get notified|appcut-launch-signup|tally|<iframe\b/i);
 }
-
 
 const pricing = html.match(/<section\b[^>]*\bid="download"[^>]*>[\s\S]*?<\/section>/)?.[0];
 assert.ok(pricing, "The pricing section must be present");

@@ -16,7 +16,8 @@ const calcGuides = "/calc/guides/";
 
 const appCutLanding = {
   brand: appCut, home: "#top", styles: ["features", "comparison", "faq"],
-  action: ["Get notified", "#appcut-launch-signup"],
+  apple: true,
+  action: ["Download", appCutBeta, "Download AppCut via TestFlight"],
 };
 const appCutGuide = {
   brand: appCut,

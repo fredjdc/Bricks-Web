@@ -3,7 +3,6 @@ export function createStaticLayouts({ appCutLanding, appCutGuide, calcGuide, cal
   return {
     "appcut/getvideoeditor.html": {
       ...appCutLanding,
-      apple: true,
       action: ["Download", appCutStore, "Download for Mac"],
     },
     "appcut/guides/index.html": appCutGuide,

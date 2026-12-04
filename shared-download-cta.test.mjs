@@ -25,7 +25,7 @@ test("the homepage and AppCut use the shared download call to action styles", ()
   assert.match(css, /\.bricks-download-cta \.bricks-cta-button \{\s*display: inline-flex/);
 });
 
-test("AppCut closing CTA has a heading, one description, and a launch signup link", async () => {
+test("AppCut closing CTA has a heading, one description, and a download link", async () => {
   const landing = renderPage("appcut/index.html", appCut);
   const closing = landing.match(/<section class="bricks-cta-section"[^>]*>[\s\S]*?<\/section>/)?.[0];
   assert.ok(closing);
@@ -36,7 +36,7 @@ test("AppCut closing CTA has a heading, one description, and a launch signup lin
   assert.equal((closing.match(/<p\b/g) ?? []).length, 1);
   assert.match(closing, /<img class="bricks-cta-icon" src="\/appcut\/AppIcon\.png" width="144" height="144" alt="">\s*<h2/);
   assert.doesNotMatch(closing, /trial|availability|bricks-cta-note/i);
-  assert.match(closing, /href="#appcut-launch-signup">Get notified<\/a>/);
+  assert.match(closing, /class="bricks-cta-button download-button"/);
   assert.match(css, /:focus-visible \{ outline: 3px solid var\(--cta-text\)/);
   assert.match(css, /@media \(prefers-reduced-motion: reduce\)/);
   for (const asset of ["images/apple-icon-white.svg", "images/apple-icon-black.svg"]) assert.ok((await read(asset)).includes("<svg"));

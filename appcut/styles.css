@@ -619,8 +619,7 @@ html:not(.js) #workflow .mobile-workflow-media-wrap { display: block; }
 .appcut-landing.launch-polish .cta-plan-link { color: var(--cta-text); }
 .appcut-landing.launch-polish .cta-plan-link:focus-visible { outline-color: var(--cta-text); }
 .appcut-landing.launch-polish .hero .download-button { font-size: 1rem; }
-.hero-signup { max-width: 400px; }
-.hero-signup, #hero-email { scroll-margin-top: 90px; }
+#hero-email { scroll-margin-top: 90px; }
 .appcut-landing.launch-polish .hero-side-still { display: block; width: 100%; height: auto; }
 .appcut-landing.launch-polish .release-eyebrow,
 .appcut-landing.launch-polish .release-step {

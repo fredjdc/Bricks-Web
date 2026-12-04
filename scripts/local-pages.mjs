@@ -62,25 +62,22 @@ function pageStyle(value, route, routes) {
 export function renderLocalPage(html, route, routes) {
   const document = parse(html);
   const attr = (node, name) => node?.attrs?.find(item => item.name === name)?.value;
-  const keepInlineSignup = route === "appcut/index.html";
 
   function include(node) {
     if (node.nodeName === "#comment") return node.data.trim() !== "site:analytics";
     if (node.tagName === "script") {
       const src = attr(node, "src");
       const path = src && siteUrl(src, route)?.pathname;
-      return attr(node, "type") === "application/ld+json" || localScripts.has(path) ||
-        (keepInlineSignup && path === "/tally-embed.js");
+      return attr(node, "type") === "application/ld+json" || localScripts.has(path);
     }
     if (node.tagName === "link") {
       return !["manifest", "preconnect", "dns-prefetch", "preload"].includes(attr(node, "rel")) ||
         (attr(node, "rel") === "preload" && siteUrl(attr(node, "href"), route));
     }
     if (node.tagName === "noscript") return node.childNodes.every(child => !/<(?:iframe|img)\b/i.test(child.value ?? ""));
-    const inlineSignupChild = keepInlineSignup && Boolean(attr(node.parentNode, "data-tally-form"));
-    if (node.tagName === "iframe") return inlineSignupChild;
+    if (node.tagName === "iframe") return false;
     if (attr(node, "id") === "cookie-consent-banner") return false;
-    return inlineSignupChild || !attr(node, "class")?.split(/\s+/).some(name => embedClasses.has(name));
+    return !attr(node, "class")?.split(/\s+/).some(name => embedClasses.has(name));
   }
 
   function prepare(node) {
